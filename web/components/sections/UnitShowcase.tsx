@@ -72,19 +72,16 @@ export function UnitShowcase({ unit }: { unit: Unit }) {
     <>
       <div className="relative">
         {unit.image ? (
-          <HoverPopImage src={unit.image} alt={unit.title} sizes="(max-width:768px) 100vw, 33vw" />
+          <HoverPopImage
+            src={unit.image}
+            alt={canOpen ? `Open presentation for ${unit.title}` : unit.title}
+            sizes="(max-width:768px) 100vw, 33vw"
+            onClick={canOpen ? () => openViewer(views.length ? "3d" : "plans") : undefined}
+          />
         ) : (
           <div className="flex aspect-[16/10] w-full items-center justify-center bg-slate-800 text-xs text-slate-400">
             Beyond Borders Architecture
           </div>
-        )}
-        {canOpen && (
-          <button
-            type="button"
-            onClick={() => openViewer(views.length ? "3d" : "plans")}
-            className="absolute inset-0 z-20 cursor-zoom-in bg-transparent"
-            aria-label={`Open presentation for ${unit.title}`}
-          />
         )}
         {canOpen && (
           <span className="pointer-events-none absolute bottom-3 right-3 z-30 rounded bg-bb-obsidian/85 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-white">

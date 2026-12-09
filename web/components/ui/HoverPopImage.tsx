@@ -1,18 +1,41 @@
 "use client";
 
 import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 
 /** Bust stale CDN/browser caches from earlier Git LFS pointer responses. */
 const MEDIA_CACHE = "20261006a";
+
+/** Hold this long on touch before the flyer pops, same as a desktop hover. */
+const LONG_PRESS_MS = 1100;
+const MOVE_CANCEL_PX = 12;
 
 function mediaSrc(src: string) {
   if (!src.startsWith("/media/")) return src;
   return src.includes("?") ? `${src}&v=${MEDIA_CACHE}` : `${src}?v=${MEDIA_CACHE}`;
 }
 
+function FlyerFrame({ src }: { src: string }) {
+  return (
+    <div className="overflow-hidden rounded-md border border-white/20 bg-bb-obsidian shadow-[0_32px_80px_-16px_rgba(11,15,23,0.7)] ring-1 ring-bb-obsidian/20">
+      <div className="relative aspect-[3/4] w-full bg-bb-obsidian sm:aspect-[4/5]">
+        <Image
+          src={src}
+          alt=""
+          fill
+          unoptimized
+          className="object-contain p-1"
+          sizes="(max-width:640px) 88vw, 26rem"
+        />
+      </div>
+    </div>
+  );
+}
+
 /**
- * Cropped thumbnail that slowly pops out only when hovering this image frame
- * (not the rest of the card) to reveal the full flyer.
+ * Cropped thumbnail that pops the full flyer on desktop hover, or after a
+ * touch long-press. A short tap still runs `onClick` (open the estate/unit).
  *
  * Served unoptimized from /media so Vercel does not wrap the file in
  * Content-Disposition: attachment (which left typology cards blank).
@@ -33,11 +56,64 @@ export function HoverPopImage({
   onClick?: () => void;
 }) {
   const resolved = mediaSrc(src);
+  const [popped, setPopped] = useState(false);
+  const [mounted, setMounted] = useState(false);
+  const timer = useRef<number | null>(null);
+  const origin = useRef<{ x: number; y: number } | null>(null);
+  const poppedRef = useRef(false);
+  const suppressClick = useRef(false);
+
+  useEffect(() => setMounted(true), []);
+
+  const clearTimer = () => {
+    if (timer.current != null) {
+      window.clearTimeout(timer.current);
+      timer.current = null;
+    }
+  };
+
+  const endPress = () => {
+    clearTimer();
+    origin.current = null;
+    poppedRef.current = false;
+    setPopped(false);
+  };
 
   return (
     <div
-      className={`group/media relative ${aspectClass} w-full bg-slate-900 ${onClick ? "cursor-pointer" : ""}`}
-      onClick={onClick}
+      className={`group/media relative ${aspectClass} w-full touch-manipulation bg-slate-900 select-none [-webkit-touch-callout:none] ${onClick ? "cursor-pointer" : ""}`}
+      onContextMenu={(event) => event.preventDefault()}
+      onPointerDown={(event) => {
+        if (event.pointerType === "mouse") return;
+        origin.current = { x: event.clientX, y: event.clientY };
+        suppressClick.current = false;
+        clearTimer();
+        timer.current = window.setTimeout(() => {
+          suppressClick.current = true;
+          poppedRef.current = true;
+          setPopped(true);
+        }, LONG_PRESS_MS);
+      }}
+      onPointerMove={(event) => {
+        if (!origin.current || poppedRef.current) return;
+        const dx = event.clientX - origin.current.x;
+        const dy = event.clientY - origin.current.y;
+        if (dx * dx + dy * dy > MOVE_CANCEL_PX * MOVE_CANCEL_PX) endPress();
+      }}
+      onPointerUp={endPress}
+      onPointerCancel={endPress}
+      onPointerLeave={(event) => {
+        if (event.pointerType !== "mouse") endPress();
+      }}
+      onClick={(event) => {
+        if (suppressClick.current) {
+          event.preventDefault();
+          event.stopPropagation();
+          suppressClick.current = false;
+          return;
+        }
+        onClick?.();
+      }}
       onKeyDown={
         onClick
           ? (event) => {
@@ -58,29 +134,30 @@ export function HoverPopImage({
           alt={onClick ? "" : alt}
           fill
           unoptimized
-          className="object-cover transition-[transform,filter] duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/media:scale-[1.04] group-hover/media:brightness-90"
+          draggable={false}
+          className="object-cover transition-[transform,filter] duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:scale-[1.04] [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:brightness-90"
           sizes={sizes}
           priority={priority}
         />
       </div>
 
       <div
-        className="pointer-events-none absolute left-1/2 top-1/2 z-50 w-[min(22rem,88vw)] -translate-x-1/2 -translate-y-[42%] scale-[0.82] opacity-0 transition-all duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/media:pointer-events-auto group-hover/media:scale-100 group-hover/media:opacity-100 sm:w-[min(26rem,70vw)]"
+        className="pointer-events-none absolute left-1/2 top-1/2 z-50 hidden w-[min(22rem,88vw)] -translate-x-1/2 -translate-y-[42%] scale-[0.82] opacity-0 transition-all duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] [@media(hover:hover)_and_(pointer:fine)]:block [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:pointer-events-auto [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:scale-100 [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:opacity-100 sm:w-[min(26rem,70vw)]"
         aria-hidden
       >
-        <div className="overflow-hidden rounded-md border border-white/20 bg-bb-obsidian shadow-[0_32px_80px_-16px_rgba(11,15,23,0.7)] ring-1 ring-bb-obsidian/20">
-          <div className="relative aspect-[3/4] w-full bg-bb-obsidian sm:aspect-[4/5]">
-            <Image
-              src={resolved}
-              alt=""
-              fill
-              unoptimized
-              className="object-contain p-1"
-              sizes="(max-width:640px) 88vw, 26rem"
-            />
-          </div>
-        </div>
+        <FlyerFrame src={resolved} />
       </div>
+
+      {mounted &&
+        popped &&
+        createPortal(
+          <div className="pointer-events-none fixed inset-0 z-[80] flex items-center justify-center bg-black/45 p-6">
+            <div className="w-[min(22rem,88vw)] sm:w-[min(26rem,70vw)]">
+              <FlyerFrame src={resolved} />
+            </div>
+          </div>,
+          document.body,
+        )}
     </div>
   );
 }
