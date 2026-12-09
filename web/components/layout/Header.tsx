@@ -284,10 +284,10 @@ export function Header() {
             </Link>
 
             <Link
-              href="/our-projects/"
+              href="/blog/"
               className="nav-link text-xs font-bold uppercase tracking-[0.14em] text-bb-ink hover:text-bb-bronze-dark"
             >
-              Services
+              Blog
             </Link>
 
             <Link
@@ -370,11 +370,11 @@ export function Header() {
                   Estates Portfolio
                 </Link>
                 <Link
-                  href="/our-projects/"
+                  href="/blog/"
                   onClick={() => setMobileOpen(false)}
                   className="block font-display text-2xl text-slate-100 hover:text-bb-bronze-light"
                 >
-                  Turnkey Services
+                  Blog
                 </Link>
                 <Link
                   href="/faqs/"

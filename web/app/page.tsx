@@ -3,6 +3,7 @@ import { FilmInvite } from "@/components/sections/FilmInvite";
 import { Hero } from "@/components/sections/Hero";
 import { LeadershipAnnouncement } from "@/components/sections/LeadershipAnnouncement";
 import { ProjectGrid } from "@/components/sections/ProjectGrid";
+import { RecentPosts } from "@/components/sections/RecentPosts";
 import { CTABand } from "@/components/sections/ProjectParts";
 import { getSeo } from "@/content/seo";
 import { absoluteUrl } from "@/lib/utils";
@@ -47,6 +48,7 @@ export default function HomePage() {
         showFooter={false}
       />
       <FilmInvite />
+      <RecentPosts />
       <CTABand />
     </>
   );

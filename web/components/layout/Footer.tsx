@@ -86,7 +86,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/our-projects/" className="hover:text-white transition">
-                  Engineering Services
+                  Services
                 </Link>
               </li>
               <li>
@@ -96,7 +96,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/blog/" className="hover:text-white transition">
-                  Industry Insights
+                  Blog
                 </Link>
               </li>
               <li>
