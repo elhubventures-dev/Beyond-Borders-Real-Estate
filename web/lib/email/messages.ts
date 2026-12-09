@@ -1,6 +1,6 @@
 import { site } from "@/content/site";
 import { absoluteUrl } from "@/lib/utils";
-import type { ContactFormData, DownloadLeadData, InspectionFormData } from "@/lib/validations/forms";
+import type { ContactFormData, DownloadLeadData, EnquiryFormData, InspectionFormData } from "@/lib/validations/forms";
 import type { EmailDocument } from "./template";
 
 export type FormEmail = {
@@ -119,6 +119,81 @@ export function consultationCustomerEmail(data: ContactFormData): FormEmail {
         { label: "Schedule an inspection", href: absoluteUrl("/schedule-an-inspection/") },
       ],
       note: "This note confirms we received your request. A consultant will follow up shortly.",
+    },
+  };
+}
+
+function interestList(interests: readonly string[]) {
+  return interests.join(", ");
+}
+
+export function enquiryInternalEmail(data: EnquiryFormData): FormEmail {
+  const name = singleLine(data.name);
+  const interest = interestList(data.interest);
+  const subject = `Buyer enquiry — ${name}`;
+  return {
+    subject,
+    document: {
+      preheader: `${name} is interested in ${interest} (${data.budget}).`,
+      eyebrow: "Sales desk",
+      title: "New buyer qualification",
+      intro: "A prospect completed the enquiry form from an advert or direct link. Reply, call, or WhatsApp them with suitable options.",
+      rows: [
+        { label: "Name", value: data.name },
+        { label: "Phone / WhatsApp", value: data.phone },
+        { label: "Email", value: data.email },
+        { label: "Interest", value: interest },
+        { label: "Budget", value: data.budget },
+        { label: "Purpose", value: data.purpose },
+        { label: "Heard about us", value: data.source },
+      ],
+      ctas: [
+        {
+          label: "Reply",
+          href: `mailto:${data.email}?subject=${encodeURIComponent(`Re: ${subject}`)}`,
+        },
+        { label: "Call", href: telHref(data.phone) },
+        {
+          label: "WhatsApp",
+          href: whatsappHref(
+            data.phone,
+            `Hello ${greetingName(data.name)}, this is Beyond Borders. We received your enquiry about ${interest} and wanted to share suitable options.`,
+          ),
+        },
+      ],
+      note: "The buyer confirmed their details are accurate and they want to explore an investment with Beyond Borders.",
+    },
+  };
+}
+
+export function enquiryCustomerEmail(data: EnquiryFormData): FormEmail {
+  const name = greetingName(data.name);
+  const interest = interestList(data.interest);
+  return {
+    subject: "We received your property enquiry",
+    document: {
+      preheader: `Thank you, ${name}. A Beyond Borders consultant will match options to your brief.`,
+      eyebrow: "Enquiry",
+      title: `Thank you, ${name}`,
+      intro: "Thank you for choosing Beyond Borders. Achieving More. A consultant will follow up with property options that fit what you shared.",
+      rows: [
+        { label: "Interest", value: interest },
+        { label: "Budget", value: data.budget },
+        { label: "Purpose", value: data.purpose },
+        { label: "Phone", value: data.phone },
+      ],
+      ctas: [
+        {
+          label: "WhatsApp us",
+          href: whatsappHref(
+            site.whatsapp,
+            `Hello Beyond Borders, I just submitted an enquiry about ${interest}. My name is ${singleLine(data.name)}.`,
+          ),
+        },
+        { label: "Call Abuja", href: telHref(site.phone) },
+        { label: "View our estates", href: absoluteUrl("/estates/") },
+      ],
+      note: "This confirms we received your enquiry. A consultant will be in touch shortly.",
     },
   };
 }

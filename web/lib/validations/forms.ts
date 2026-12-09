@@ -55,3 +55,54 @@ export const downloadLeadSchema = z.object({
 });
 
 export type DownloadLeadData = z.infer<typeof downloadLeadSchema>;
+
+export const enquiryInterests = [
+  "Land",
+  "Residential Property",
+  "Commercial Property",
+  "Estate Investment",
+  "Other",
+] as const;
+
+export const enquiryBudgets = [
+  "Below ₦5 Million",
+  "₦5M – ₦10M",
+  "₦10M – ₦20M",
+  "₦20M – ₦50M",
+  "₦50M – ₦100M",
+  "Above ₦100M",
+] as const;
+
+export const enquiryPurposes = [
+  "Personal Use",
+  "Investment / Capital Appreciation",
+  "Building for Rental Income",
+  "Land Banking",
+] as const;
+
+export const enquirySources = [
+  "Facebook",
+  "Instagram",
+  "WhatsApp",
+  "Referral",
+  "Other",
+] as const;
+
+export const enquirySchema = z.object({
+  name: z.string().trim().min(2, "Please enter your full name"),
+  phone: z
+    .string()
+    .trim()
+    .min(7, "Enter a valid phone or WhatsApp number")
+    .refine((value) => value.replace(/\D/g, "").length >= 7, "Enter a valid phone or WhatsApp number"),
+  email: z.string().trim().email("Enter a valid email"),
+  interest: z.array(z.enum(enquiryInterests)).min(1, "Choose at least one property"),
+  budget: z.enum(enquiryBudgets, { message: "Choose your budget" }),
+  purpose: z.enum(enquiryPurposes, { message: "Choose your purpose for buying" }),
+  source: z.enum(enquirySources, { message: "Tell us how you heard about us" }),
+  declaration: z
+    .boolean()
+    .refine((value) => value === true, { message: "Please confirm the declaration to continue" }),
+});
+
+export type EnquiryFormData = z.infer<typeof enquirySchema>;

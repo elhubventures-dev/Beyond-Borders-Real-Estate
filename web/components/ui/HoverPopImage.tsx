@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 
 /** Bust stale CDN/browser caches from earlier Git LFS pointer responses. */
@@ -56,6 +56,23 @@ export function HoverPopImage({
   onClick?: () => void;
 }) {
   const resolved = mediaSrc(src);
+  const [ratio, setRatio] = useState<number | null>(null);
+  const frameRef = useRef<HTMLDivElement>(null);
+
+  const rememberRatio = (img: HTMLImageElement) => {
+    if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+      setRatio(img.naturalWidth / img.naturalHeight);
+    }
+  };
+
+  useEffect(() => {
+    const img = frameRef.current?.querySelector("img");
+    if (!img) return;
+    if (img.complete) rememberRatio(img);
+    const onLoad = () => rememberRatio(img);
+    img.addEventListener("load", onLoad);
+    return () => img.removeEventListener("load", onLoad);
+  }, [resolved]);
   const [popped, setPopped] = useState(false);
   const [mounted, setMounted] = useState(false);
   const timer = useRef<number | null>(null);
@@ -79,9 +96,17 @@ export function HoverPopImage({
     setPopped(false);
   };
 
+  const desktopAspect = aspectClass
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((token) => (token.includes(":") ? token : `sm:${token}`))
+    .join(" ");
+
   return (
     <div
-      className={`group/media relative ${aspectClass} w-full touch-manipulation bg-slate-900 select-none [-webkit-touch-callout:none] ${onClick ? "cursor-pointer" : ""}`}
+      ref={frameRef}
+      className={`group/media relative w-full touch-manipulation bg-slate-900 select-none [-webkit-touch-callout:none] max-sm:[aspect-ratio:var(--bb-media-ratio,3/4)] ${desktopAspect} ${onClick ? "cursor-pointer" : ""}`}
+      style={ratio ? ({ "--bb-media-ratio": String(ratio) } as CSSProperties) : undefined}
       onContextMenu={(event) => event.preventDefault()}
       onPointerDown={(event) => {
         if (event.pointerType === "mouse") return;
@@ -135,9 +160,15 @@ export function HoverPopImage({
           fill
           unoptimized
           draggable={false}
-          className="object-cover transition-[transform,filter] duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:scale-[1.04] [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:brightness-90"
+          className="object-contain sm:object-cover transition-[transform,filter] duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:scale-[1.04] [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:brightness-90"
           sizes={sizes}
           priority={priority}
+          onLoad={(event) => {
+            const img = event.currentTarget;
+            if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+              setRatio(img.naturalWidth / img.naturalHeight);
+            }
+          }}
         />
       </div>
 

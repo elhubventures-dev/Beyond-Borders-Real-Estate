@@ -50,6 +50,12 @@ export const seoByPath: Record<string, SeoEntry> = {
     description: "Visit our Jahi office or reach us by phone, WhatsApp or email.",
     path: "/contact-us/",
   },
+  "/enquiry/": {
+    title: "Real Estate Enquiry",
+    description:
+      "Tell Beyond Borders what you want to buy, your budget, and your purpose. We will follow up with suitable property options.",
+    path: "/enquiry/",
+  },
   "/faqs/": {
     title: `FAQs | ${site.name}`,
     description: "Answers about buying homes and land with Beyond Borders.",
@@ -113,6 +119,7 @@ export const sitemapPaths = [
   "/lands/",
   "/schedule-an-inspection/",
   "/contact-us/",
+  "/enquiry/",
   "/faqs/",
   "/blog/",
   "/our-projects/",
