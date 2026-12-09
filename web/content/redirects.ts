@@ -190,4 +190,14 @@ export const redirects: { source: string; destination: string; permanent: boolea
     destination: "/within-the-construction-industry-as-their-overdraft/",
     permanent: true,
   },
+  {
+    source: "/blog/white-city-beverly-christmas-promo",
+    destination: "/white-city-beverly-christmas-promo/",
+    permanent: true,
+  },
+  {
+    source: "/blog/white-city-beverly-christmas-promo/",
+    destination: "/white-city-beverly-christmas-promo/",
+    permanent: true,
+  },
 ];

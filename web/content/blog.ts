@@ -6,6 +6,7 @@ export type BlogPost = {
   category: string;
   image?: string;
   body: string[];
+  cta?: { label: string; href: string };
   /** WP bodies were theme Lorem Ipsum; copy below is rewritten for readable UX while preserving title/URL. */
   sourceNote?: string;
 };
@@ -15,6 +16,26 @@ export type BlogPost = {
  * Original post HTML was WPBakery + Lorem Ipsum (theme demo) — titles, dates, and slugs match SQL.
  */
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "white-city-beverly-christmas-promo",
+    title: "Special Christmas Promo: 50% Off White City Beverly Plots",
+    date: "2026-12-09",
+    category: "Offers",
+    image: "/media/campaigns/christmas/white-city-beverly.jpg",
+    excerpt:
+      "Serviced plots at White City Beverly, directly opposite Idu Railway Station, Abuja, are 50% off this Christmas — from ₦20 million, with fees waived and an instant gift. T&Cs apply.",
+    cta: {
+      label: "Enquire about this offer",
+      href: "/enquiry/",
+    },
+    body: [
+      "White City Beverly is on a Special Christmas Promo: 50% off serviced plots, directly opposite Idu Railway Station, Abuja. Documentation and application fees are waived, and every purchase includes an instant gift. Terms and conditions apply.",
+      "Promo prices run from ₦20 million to ₦60 million. A 250 SQM plot is ₦20 million (was ₦40 million). A 300 SQM plot is ₦30 million (was ₦60 million). A 500 SQM plot is ₦40 million (was ₦80 million). A 750 SQM plot is ₦60 million (was ₦120 million).",
+      "The estate is planned with an EV charging station, 24/7 power, street lights, tarred roads, home automation, and advanced security.",
+      "The instant gift on purchase includes rice, vegetable oil, a Smart TV, a smartphone, and a refrigerator. Terms and conditions apply.",
+      "To ask about a plot size, payment, or an inspection, send an enquiry and a Beyond Borders consultant will follow up.",
+    ],
+  },
   {
     slug: "5-points-to-consider-when-choosing-a-general-contractor",
     title: "5 Points to Consider When Choosing a General Contractor",
