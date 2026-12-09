@@ -200,4 +200,14 @@ export const redirects: { source: string; destination: string; permanent: boolea
     destination: "/white-city-beverly-christmas-promo/",
     permanent: true,
   },
+  {
+    source: "/blog/white-city-beverly-silver-christmas-promo",
+    destination: "/white-city-beverly-silver-christmas-promo/",
+    permanent: true,
+  },
+  {
+    source: "/blog/white-city-beverly-silver-christmas-promo/",
+    destination: "/white-city-beverly-silver-christmas-promo/",
+    permanent: true,
+  },
 ];

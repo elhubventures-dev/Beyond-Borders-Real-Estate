@@ -17,6 +17,25 @@ export type BlogPost = {
  */
 export const blogPosts: BlogPost[] = [
   {
+    slug: "white-city-beverly-silver-christmas-promo",
+    title: "Silver: 3-Bedroom Duplex with BQ at White City Beverly, Now ₦119 Million",
+    date: "2026-12-09",
+    category: "Offers",
+    image: "/media/campaigns/christmas/units/beverly-silver-christmas.jpg",
+    excerpt:
+      "The Silver 3-bedroom duplex with BQ at White City Beverly, opposite Idu Railway, Abuja, is ₦119 million this Christmas — down from ₦238 million. FCDA approved. T&Cs apply.",
+    cta: {
+      label: "Enquire about this offer",
+      href: "/enquiry/",
+    },
+    body: [
+      "Silver at White City Beverly is now selling under the Special Christmas Promo. This 3-bedroom duplex with a boys' quarters sits in Idu, Abuja, opposite Idu Railway Station.",
+      "The original price was ₦238 million. The Christmas price is ₦119 million, which is 50% off. Terms and conditions apply.",
+      "The home is in an FCDA-approved layout, with an electric vehicle charging station, full home automation, 24/7 security, recreation facilities, and a high return on investment.",
+      "To ask about availability, payment, or an inspection, send an enquiry and a Beyond Borders consultant will follow up.",
+    ],
+  },
+  {
     slug: "white-city-beverly-christmas-promo",
     title: "Special Christmas Promo: 50% Off White City Beverly Plots",
     date: "2026-12-09",
