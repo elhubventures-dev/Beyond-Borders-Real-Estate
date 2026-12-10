@@ -43,7 +43,7 @@ export default function HomePage() {
       <ProjectGrid
         title="Selected communities"
         subtitle="Six current estates. Prices, floor plans, and the rest of the portfolio stay on their own pages."
-        limit={6}
+        featuredIds={["beverly", "savanah", "dallas", "davos", "royal-beverly", "royal-dallas"]}
         showFilters={false}
         showFooter={false}
       />

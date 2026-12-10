@@ -15,12 +15,14 @@ export function ProjectGrid({
   title = "Master-Planned Communities",
   subtitle = "Architecturally planned residential estates and land investments across Abuja and Port Harcourt. Built for capital preservation and refined family living.",
   limit,
+  featuredIds,
   showFilters = true,
   showFooter = true,
 }: {
   title?: string;
   subtitle?: string;
   limit?: number;
+  featuredIds?: string[];
   showFilters?: boolean;
   showFooter?: boolean;
 }) {
@@ -43,14 +45,21 @@ export function ProjectGrid({
     router.push(houses ? project.housesSlug : project.landsSlug || project.housesSlug);
   };
 
-  const filteredProjects = projects
+  const listedProjects = featuredIds
+    ? featuredIds.flatMap((id) => {
+        const project = projects.find((item) => item.id === id);
+        return project ? [project] : [];
+      })
+    : projects;
+
+  const filteredProjects = listedProjects
     .filter((p) => {
       if (activeTab === "all") return true;
       if (activeTab === "houses") return p.houses && p.houses.length > 0;
       if (activeTab === "lands") return p.lands && p.lands.length > 0;
       return true;
     })
-    .slice(0, limit ?? projects.length);
+    .slice(0, limit ?? listedProjects.length);
 
   return (
     <section className="relative mx-auto max-w-7xl px-6 py-20 md:py-28">
@@ -152,19 +161,6 @@ export function ProjectGrid({
                     </div>
                   )}
 
-                  {/* Top Location & Distance Badges */}
-                  <div className={`pointer-events-none absolute left-3.5 top-3.5 z-10 flex max-w-[58%] flex-wrap gap-2 ${soldOut ? "" : "transition-opacity duration-700 group-hover/media:opacity-0"}`}>
-                    <span className="rounded bg-black/60 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-md">
-                      {meta.locationBadge}
-                    </span>
-                    {!soldOut && (
-                      <span className="rounded bg-bb-bronze/90 px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-white backdrop-blur-md">
-                        {meta.distanceBadge}
-                      </span>
-                    )}
-                  </div>
-
-                  {/* Price Tag Floating Overlay */}
                   <div className={`pointer-events-none absolute bottom-3.5 left-3.5 right-3.5 z-10 flex items-end justify-between ${soldOut ? "" : "transition-opacity duration-700 group-hover/media:opacity-0"}`}>
                     <div>
                       <span className="text-[10px] font-bold uppercase tracking-widest text-bb-bronze-light">
@@ -225,6 +221,16 @@ export function ProjectGrid({
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                         </svg>
                         <span>CCTV • 24/7 Security • Paved Road Network</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <svg className="h-4 w-4 shrink-0 text-bb-bronze" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        <span className="font-medium text-slate-800">
+                          {meta.locationBadge}
+                          {meta.distanceBadge ? ` • ${meta.distanceBadge}` : ""}
+                        </span>
                       </div>
                     </div>
                   </div>
