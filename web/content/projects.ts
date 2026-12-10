@@ -1151,7 +1151,7 @@ export const projects: Project[] = [
     id: "davos",
     name: "KingsCity Davos 1&2",
     shortName: "Davos",
-    cardImage: "/media/campaigns/christmas/units/davos-terrace-3bed.jpg",
+    cardImage: "/media/campaigns/christmas/kingscity-davos.jpg",
     housesSlug: "/houses-kingscity-davos/",
     landsSlug: "/lands-kingscity-davos/",
     inspectionLabel: "KingsCity Davos 1&2 (Katampe Extension Abuja)",
