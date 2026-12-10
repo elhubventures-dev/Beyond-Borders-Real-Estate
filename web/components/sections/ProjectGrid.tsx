@@ -121,8 +121,6 @@ export function ProjectGrid({
             const meta = {
               locationBadge: project.locationBadge,
               distanceBadge: project.distanceBadge,
-              startingHouse: project.startingHouse,
-              startingLand: project.startingLand,
               houseTypes: project.houseTypes,
               landSizes: project.landSizes,
             };
@@ -151,8 +149,6 @@ export function ProjectGrid({
                       onClick={soldOut ? undefined : () => openCard(project)}
                     />
                   </div>
-                  <div className={`pointer-events-none absolute inset-0 z-[5] bg-gradient-to-t from-transparent via-transparent to-black/15 ${soldOut ? "" : "transition-opacity duration-700 group-hover/media:opacity-40"}`} />
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[6] h-32 bg-gradient-to-t from-black from-25% via-black/75 to-transparent" />
                   {soldOut && (
                     <div className="pointer-events-none absolute right-0 top-0 z-20 h-28 w-28 overflow-hidden">
                       <span className="absolute left-[-18%] top-[26px] w-[170%] rotate-45 border-y border-[#c4a574]/80 bg-[#0b0f17] py-1.5 text-center text-[10px] font-bold uppercase tracking-[0.22em] text-[#f5f8f5] shadow-[0_10px_18px_-10px_rgba(11,15,23,0.85)]">
@@ -161,24 +157,6 @@ export function ProjectGrid({
                     </div>
                   )}
 
-                  <div className={`pointer-events-none absolute bottom-3.5 left-3.5 right-3.5 z-10 flex items-end justify-between ${soldOut ? "" : "transition-opacity duration-700 group-hover/media:opacity-0"}`}>
-                    <div>
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-bb-bronze-light">
-                        {soldOut ? "Allocation" : "Starting From"}
-                      </span>
-                      <p className="font-display text-xl font-medium text-white drop-shadow-sm">
-                        {soldOut ? "Fully allocated" : meta.startingHouse}
-                      </p>
-                    </div>
-                    {!soldOut && meta.startingLand && (
-                      <div className="text-right">
-                        <span className="text-[10px] font-bold uppercase tracking-widest text-slate-300">
-                          Land From
-                        </span>
-                        <p className="text-sm font-semibold text-white">{meta.startingLand}</p>
-                      </div>
-                    )}
-                  </div>
                 </div>
 
                 {/* Card Body */}
