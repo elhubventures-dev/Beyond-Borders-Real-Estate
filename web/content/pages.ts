@@ -193,12 +193,12 @@ export const pageAnswers = {
   estates: {
     title: "Estates in Abuja and Port Harcourt",
     answer:
-      "Beyond Borders estates offer smart homes, Buy and Build plots, and titled land in Abuja — Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, and Jahi — and in Port Harcourt at Igurita, Isiokpo, and Omagwa. Open an estate page for the published prices, sizes, and inspection booking.",
+      "Beyond Borders estates offer smart homes, Buy and Build plots, and titled land in Abuja — Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, and Jahi — plus Beyond Towers in Jabi, and in Port Harcourt at Igurita, Isiokpo, and Omagwa. Open an estate page for the published prices, sizes, and inspection booking.",
   },
   houses: {
     title: "Smart homes for sale in Abuja",
     answer:
-      "These pages list finished smart homes and duplex packages Beyond Borders publishes in Abuja, including White City, Royal City, Aspen, KingsCity Davos, Halaand Estate, and The White Court. Each estate page shows the unit types and the prices published for that project. Port Harcourt pages on this site are mainly land.",
+      "These pages list White City and Royal City houses for sale in Abuja, plus Aspen, KingsCity Davos, Halaand Estate, The White Court, and Beyond Towers in Jabi. Each estate page shows the unit types and the prices published for that project. Port Harcourt pages on this site are mainly land.",
   },
   lands: {
     title: "Land for sale in Abuja and Port Harcourt",

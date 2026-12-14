@@ -44,6 +44,8 @@ function priceSentence(label: string | undefined, noun: "Homes" | "Plots") {
 }
 
 function houseTopic(project: Project) {
+  if (project.id === "beyond-towers") return "Beyond Towers in Jabi";
+  if (project.id === "manhattan") return "Kings City Manhattan, Igurita";
   if (project.id === "cec-ph") return "Convention Grounds, Port Harcourt";
   if (project.id === "hectare-abuja") return "Hectare Land for Sale in Abuja";
   if (project.houses.length === 0) return `${project.name} Plots`;
@@ -51,6 +53,11 @@ function houseTopic(project: Project) {
 }
 
 function houseDescription(project: Project) {
+  if (project.id === "beyond-towers") {
+    return fitDescription(
+      "Beyond Towers is The Borderless, twin towers in Jabi, Abuja, with residential apartments, a skybridge, and retail space. Ask Beyond Borders for availability.",
+    );
+  }
   return fitDescription(
     `${project.name} in ${placeLine(project)}: ${project.houseTypes}. ${priceSentence(project.startingHouse, project.houses.length === 0 ? "Plots" : "Homes")} Book an inspection with Beyond Borders.`,
   );
@@ -84,14 +91,14 @@ export const seoByPath: Record<string, SeoEntry> = {
   "/estates/": {
     title: withBrand("Estates in Abuja and Port Harcourt"),
     description: fitDescription(
-      "Browse Beyond Borders estates in Abuja (Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, Jahi) and Port Harcourt (Igurita, Isiokpo, Omagwa), with homes, plots, and hectare land.",
+      "Beyond Borders estates include White City, Royal City, and Beyond Towers in Jabi, Abuja, plus land in Igurita, Isiokpo, and Omagwa, Port Harcourt.",
     ),
     path: "/estates/",
   },
   "/houses/": {
     title: withBrand("Smart Homes for Sale in Abuja"),
     description: fitDescription(
-      "Smart homes and duplex packages from Beyond Borders in Abuja, including White City, Royal City, Aspen, KingsCity Davos, Halaand Estate, and The White Court. Prices are on each estate page.",
+      "White City and Royal City houses for sale in Abuja, plus Aspen, KingsCity Davos, and Beyond Towers in Jabi. Prices are on each estate page.",
     ),
     path: "/houses/",
   },

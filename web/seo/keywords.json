@@ -32,14 +32,16 @@
       "keyword": "smart homes for sale in Abuja",
       "variants": [
         "smart homes",
-        "Abuja smart homes"
+        "Abuja smart homes",
+        "Royal City houses for sale",
+        "White City"
       ],
       "priority": 2,
       "intent": "commercial",
       "target": "/houses/",
       "pages": [],
       "source": "site",
-      "notes": "Houses index. Phrase 'smart homes' appears in the homepage and estates answers.",
+      "notes": "Houses index. Search Console, 8–12 Dec 2026, showed 'royal city houses for sale' once at position 28 and 'white city' twice at position 2.5. Both names are already this catalogue.",
       "kind": "hub",
       "region": "ng",
       "cluster": "hub",
@@ -49,7 +51,8 @@
       "phrases": [
         "smart homes for sale in Abuja",
         "Abuja smart homes",
-        "smart homes"
+        "smart homes",
+        "Royal City houses for sale"
       ]
     },
     {
@@ -984,6 +987,7 @@
     {
       "keyword": "Kings City Manhattan Parks",
       "variants": [
+        "Igurita",
         "Kings City Manhattan Parks plots"
       ],
       "priority": 14,
@@ -991,7 +995,7 @@
       "target": "/lands-kingscity-manhattan/",
       "pages": [],
       "source": "site",
-      "notes": "Single listing page for Kings City Manhattan Parks.",
+      "notes": "Search Console, 8–12 Dec 2026: 'igurita' had 1 impression at position 9. This is the Port Harcourt estate at Igurita.",
       "kind": "estate-lands",
       "region": "port-harcourt",
       "cluster": "ph",
@@ -1000,6 +1004,7 @@
       "soldOut": false,
       "phrases": [
         "Kings City Manhattan Parks",
+        "Igurita",
         "Kings City Manhattan Parks plots"
       ]
     },
@@ -1114,16 +1119,17 @@
       ]
     },
     {
-      "keyword": "The Borderless — Beyond Twin Towers homes",
+      "keyword": "Beyond Towers",
       "variants": [
-        "The Borderless — Beyond Twin Towers"
+        "Beyond Twin Towers",
+        "The Borderless"
       ],
       "priority": 12,
       "intent": "commercial",
       "target": "/houses-beyond-towers/",
       "pages": [],
       "source": "site",
-      "notes": "Houses page for The Borderless — Beyond Twin Towers.",
+      "notes": "Search Console, 8–12 Dec 2026: 'beyond towers' had 26 impressions, average position 4.6, and no clicks. This houses URL had 36 impressions.",
       "kind": "estate-houses",
       "region": "abuja",
       "cluster": "jabi",
@@ -1131,8 +1137,9 @@
       "pair": "/lands-beyond-towers/",
       "soldOut": false,
       "phrases": [
-        "The Borderless — Beyond Twin Towers homes",
-        "The Borderless — Beyond Twin Towers"
+        "Beyond Towers",
+        "Beyond Twin Towers",
+        "The Borderless"
       ]
     },
     {
@@ -1177,6 +1184,29 @@
       "phrases": [
         "International Convention Grounds",
         "Airport Road auditorium"
+      ]
+    },
+    {
+      "keyword": "Same Global Estate Abuja",
+      "variants": [
+        "Same Global Housing Estate",
+        "Same Global Estate"
+      ],
+      "priority": 11,
+      "intent": "informational",
+      "target": "/same-global-estate-abuja/",
+      "pages": [],
+      "source": "search-console",
+      "notes": "Separate Abuja estate. The post names it and links to the public map. It is not a Beyond Borders listing.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 280,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "Same Global Housing Estate",
+        "Same Global Estate"
       ]
     },
     {

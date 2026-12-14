@@ -86,6 +86,28 @@ export function BlogArticle({ post, posts }: { post: BlogPost; posts: BlogPost[]
             ))}
           </div>
 
+          {post.sources && post.sources.length > 0 && (
+            <div className="mt-8 max-w-3xl">
+              <h2 className="text-xs font-bold uppercase tracking-[0.18em] text-bb-bronze-dark">
+                Sources for this place
+              </h2>
+              <ul className="mt-3 space-y-2 text-base">
+                {post.sources.map((source) => (
+                  <li key={source.href}>
+                    <a
+                      href={source.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="text-bb-ink underline decoration-bb-bronze/40 underline-offset-2 hover:text-bb-bronze-dark"
+                    >
+                      {source.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {post.cta && (
             <div className="mt-10 max-w-3xl rounded-lg border border-bb-border bg-bb-cream px-6 py-6">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-bb-bronze-dark">

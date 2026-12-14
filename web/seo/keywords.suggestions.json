@@ -18,6 +18,17 @@
       "brief": "docs/seo/content-briefs.md"
     },
     {
+      "keyword": "same global estate",
+      "variants": [
+        "same global estate abuja",
+        "same global housing estate abuja",
+        "duplex for sale same global estate abuja"
+      ],
+      "why": "A different Abuja housing estate. Covered only by the guide at /same-global-estate-abuja/, which says Beyond Borders does not sell it. Zero-volume variants (a flat number, a church, a misspelled duplex query) do not get their own pages.",
+      "evidence": "Nigeria broad-match export 14 Dec 2026 (volumes 1000, 110, and 20 on the place-name queries; other variants at 0) and Search Console performance export dated 14 Dec 2026. No official estate website was verified; the guide links to the public map.",
+      "brief": "/same-global-estate-abuja/"
+    },
+    {
       "keyword": "payment plan for land in Abuja",
       "variants": ["instalment plots Abuja"],
       "why": "The FAQ says payment plans exist and tells buyers to confirm terms. There is no page with a plan table.",

@@ -9,6 +9,8 @@ export type BlogPost = {
   youtubeId?: string;
   body: string[];
   cta?: { label: string; href: string };
+  /** Pages that document another place named in the article. */
+  sources?: { href: string; label: string }[];
   /** WP bodies were theme Lorem Ipsum; copy below is rewritten for readable UX while preserving title/URL. */
   sourceNote?: string;
 };
@@ -18,6 +20,36 @@ export type BlogPost = {
  * Original post HTML was WPBakery + Lorem Ipsum (theme demo) — titles, dates, and slugs match SQL.
  */
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "same-global-estate-abuja",
+    title: "Same Global Estate, Abuja: a different housing estate",
+    date: "2026-12-14",
+    category: "Guides",
+    excerpt:
+      "Same Global Estate is a housing neighborhood in Abuja, not a Beyond Borders project. No official website was verified; the public map is linked.",
+    cta: {
+      label: "See Beyond Borders estates",
+      href: "/estates/",
+    },
+    sources: [
+      {
+        href: "https://mapcarta.com/W701173099",
+        label: "Map of Same Global Housing Estate",
+      },
+      {
+        href: "https://thetop10magazine.com.ng/nigerias-top-10-real-estate-disruptors-2022/",
+        label: "The Top10 Magazine on Same Global Systems Ltd and Dakwo",
+      },
+    ],
+    body: [
+      "Same Global Estate is a housing neighborhood in Abuja. People also search for it as Same Global Estate Abuja and Same Global Housing Estate Abuja. It is not a Beyond Borders estate, and this company does not sell its homes or plots.",
+      "The public map places Same Global Housing Estate in the Federal Capital Territory, near Kabusa Gardens Estate and SunnyVale Estate. Public listings use Dakwo District, Abuja, as the area name. Confirm the block, the plot, and the area council on the title documents before you pay.",
+      "A 2022 profile says Same Global Systems Ltd was the first developer to open Dakwo District, and that duplexes and blocks of flats there were built and handed over. That article does not list a current price, a 4-bedroom offer, or which flat is for sale.",
+      "Queries such as duplex in Same Global Estate, 4 bedroom duplex Same Global Estate, and a block and flat number do not match any listing Beyond Borders publishes. This note also does not name a Catholic church or a local-government office for the estate. No reliable public page does.",
+      "No official Same Global Estate website could be verified. The stable public page for the neighborhood is the map linked below. Use that map, then confirm any sale with the estate office and your solicitor.",
+      "If you want a Beyond Borders home or plot in Abuja or Port Harcourt, use the estates index. Those pages are this company’s own projects.",
+    ],
+  },
   {
     slug: "abuja-premier-address-white-city-beverly",
     title: "Abuja’s Premier Address: White City Beverly, Opposite Idu Railway",

@@ -61,6 +61,8 @@ function contextualTargets(page) {
     add("/houses-white-city-beverly/");
     add("/lands-white-city-beverly/");
   }
+  if (page.target === "/houses/" || page.target === "/estates/") add("/houses-beyond-towers/");
+  if (page.target === "/estates/") add("/lands-kingscity-manhattan/");
   if (page.kind === "estate-houses") add("/houses/");
   if (page.kind === "estate-lands") add("/lands/");
   if (page.kind === "blog") add("/blog/");
