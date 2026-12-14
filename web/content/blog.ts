@@ -5,6 +5,8 @@ export type BlogPost = {
   excerpt: string;
   category: string;
   image?: string;
+  /** YouTube video id. The article shows the official embed instead of a downloaded file. */
+  youtubeId?: string;
   body: string[];
   cta?: { label: string; href: string };
   /** WP bodies were theme Lorem Ipsum; copy below is rewritten for readable UX while preserving title/URL. */
@@ -16,6 +18,25 @@ export type BlogPost = {
  * Original post HTML was WPBakery + Lorem Ipsum (theme demo) — titles, dates, and slugs match SQL.
  */
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "abuja-premier-address-white-city-beverly",
+    title: "Abuja’s Premier Address: White City Beverly, Opposite Idu Railway",
+    date: "2026-12-14",
+    category: "Offers",
+    image: "/media/blog/abuja-premier-address-white-city-beverly.jpg",
+    youtubeId: "Avs4WyZSEdY",
+    excerpt:
+      "Watch White City Beverly, opposite Idu Railway in Abuja. Homes and serviced plots are available now at a special discount.",
+    cta: {
+      label: "Enquire about this offer",
+      href: "/enquiry/",
+    },
+    body: [
+      "White City Beverly is Abuja’s premier address, directly opposite Idu Railway Station. This film walks through the estate and the offer now open to buyers.",
+      "You can own a home or a serviced plot at White City Beverly, currently at a special discount. Terms and conditions apply.",
+      "To ask about a home, a plot size, or an inspection, send an enquiry and a Beyond Borders consultant will follow up.",
+    ],
+  },
   {
     slug: "white-city-beverly-silver-christmas-promo",
     title: "Silver: 3-Bedroom Duplex with BQ at White City Beverly, Now ₦119 Million",

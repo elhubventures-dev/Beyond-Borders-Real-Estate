@@ -50,19 +50,34 @@ export function BlogArticle({ post, posts }: { post: BlogPost; posts: BlogPost[]
             {minutes} min read
           </p>
 
-          {post.image && (
-            <figure className="mt-8 overflow-hidden rounded-lg border border-bb-border bg-bb-sand">
-              <Image
-                src={post.image}
-                alt={post.title}
-                width={imageSize?.width ?? 1600}
-                height={imageSize?.height ?? 900}
-                className="h-auto w-full"
-                style={{ width: "100%", height: "auto" }}
-                sizes="(max-width: 1024px) 100vw, 840px"
-                priority
-              />
-            </figure>
+          {post.youtubeId ? (
+            <div className="mt-8 overflow-hidden rounded-lg border border-bb-border bg-black">
+              <div className="aspect-video">
+                <iframe
+                  className="h-full w-full"
+                  src={`https://www.youtube.com/embed/${post.youtubeId}`}
+                  title={post.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                />
+              </div>
+            </div>
+          ) : (
+            post.image && (
+              <figure className="mt-8 overflow-hidden rounded-lg border border-bb-border bg-bb-sand">
+                <Image
+                  src={post.image}
+                  alt={post.title}
+                  width={imageSize?.width ?? 1600}
+                  height={imageSize?.height ?? 900}
+                  className="h-auto w-full"
+                  style={{ width: "100%", height: "auto" }}
+                  sizes="(max-width: 1024px) 100vw, 840px"
+                  priority
+                />
+              </figure>
+            )
           )}
 
           <div className="mt-8 max-w-3xl space-y-5 text-lg leading-8 text-slate-700">

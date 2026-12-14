@@ -210,4 +210,14 @@ export const redirects: { source: string; destination: string; permanent: boolea
     destination: "/white-city-beverly-silver-christmas-promo/",
     permanent: true,
   },
+  {
+    source: "/blog/abuja-premier-address-white-city-beverly",
+    destination: "/abuja-premier-address-white-city-beverly/",
+    permanent: true,
+  },
+  {
+    source: "/blog/abuja-premier-address-white-city-beverly/",
+    destination: "/abuja-premier-address-white-city-beverly/",
+    permanent: true,
+  },
 ];
