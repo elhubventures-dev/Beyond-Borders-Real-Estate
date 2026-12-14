@@ -1,23 +1,27 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteChrome } from "@/components/layout/SiteChrome";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/content/site";
 import { siteGraph } from "@/lib/schema";
 import "./globals.css";
 
-const display = Source_Serif_4({
-  subsets: ["latin"],
-  weight: ["500", "600"],
+const display = localFont({
+  src: "../fonts/source-serif-4-latin.woff2",
+  weight: "500 600",
+  style: "normal",
   variable: "--font-display-face",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-const sans = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const sans = localFont({
+  src: "../fonts/inter-latin.woff2",
+  weight: "100 900",
+  style: "normal",
   variable: "--font-sans-face",
   display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 export const metadata: Metadata = {
