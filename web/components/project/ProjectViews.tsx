@@ -42,10 +42,11 @@ export function HousesProjectBody({ project }: { project: Project }) {
   const units = project.houses.length > 0 ? project.houses : (project.lands ?? []);
   const kind = project.houses.length > 0 ? "houses" : "lands";
   const path = kind === "houses" ? project.housesSlug : (project.landsSlug ?? project.housesSlug);
+  const linkUsed = new Set<string>();
   return (
     <>
       <JsonLd data={listingJsonLd(project, units, path)} />
-      <ProjectPageHeader project={project} kind={kind} />
+      <ProjectPageHeader project={project} kind={kind} linkUsed={linkUsed} />
       <UnitPricing
         title={
           project.catalogTitle ??
@@ -69,7 +70,7 @@ export function HousesProjectBody({ project }: { project: Project }) {
       <ProjectVideos project={project} />
       <ProjectProgressGallery project={project} />
       <EstateFees project={project} />
-      <FeatureList features={project.features} />
+      <FeatureList features={project.features} path={path} linkUsed={linkUsed} />
       <EstateFaqs project={project} />
       {!project.soldOut && <CTABand />}
     </>
@@ -78,10 +79,12 @@ export function HousesProjectBody({ project }: { project: Project }) {
 
 export function LandsProjectBody({ project }: { project: Project }) {
   const lands = project.lands ?? [];
+  const path = project.landsSlug ?? project.housesSlug;
+  const linkUsed = new Set<string>();
   return (
     <>
       <JsonLd data={listingJsonLd(project, lands, project.landsSlug ?? project.housesSlug)} />
-      <ProjectPageHeader project={project} kind="lands" />
+      <ProjectPageHeader project={project} kind="lands" linkUsed={linkUsed} />
       <UnitPricing
         title={`${project.name} — Demarcated Land Plots`}
         units={lands}
@@ -101,7 +104,7 @@ export function LandsProjectBody({ project }: { project: Project }) {
       <ProjectVideos project={project} />
       <ProjectProgressGallery project={project} />
       <EstateFees project={project} />
-      <FeatureList features={project.features} />
+      <FeatureList features={project.features} path={path} linkUsed={linkUsed} />
       <EstateFaqs project={project} />
       {!project.soldOut && <CTABand />}
     </>

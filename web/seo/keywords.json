@@ -1,0 +1,1357 @@
+{
+  "mode": "discovered",
+  "updatedAt": "2026-12-14",
+  "note": "Provisional keywords discovered from this site's pages. No search-volume numbers. Replace this file to switch the generator to provided mode.",
+  "keywords": [
+    {
+      "keyword": "smart homes in Abuja and Port Harcourt",
+      "variants": [
+        "Beyond Borders",
+        "Beyond Borders Real Estate",
+        "Beyond Borders Real Estate Ltd"
+      ],
+      "priority": 1,
+      "intent": "navigational",
+      "target": "/",
+      "pages": [],
+      "source": "site",
+      "notes": "Provisional head term from the homepage title. Brand variants point here so the name is not split across pages.",
+      "kind": "home",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 520,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "Beyond Borders Real Estate Ltd",
+        "Beyond Borders Real Estate",
+        "Beyond Borders"
+      ]
+    },
+    {
+      "keyword": "smart homes for sale in Abuja",
+      "variants": [
+        "smart homes",
+        "Abuja smart homes"
+      ],
+      "priority": 2,
+      "intent": "commercial",
+      "target": "/houses/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses index. Phrase 'smart homes' appears in the homepage and estates answers.",
+      "kind": "hub",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 420,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "smart homes for sale in Abuja",
+        "Abuja smart homes",
+        "smart homes"
+      ]
+    },
+    {
+      "keyword": "titled land",
+      "variants": [
+        "titled land in Abuja",
+        "Buy & Build",
+        "Buy and Build"
+      ],
+      "priority": 3,
+      "intent": "commercial",
+      "target": "/lands/",
+      "pages": [],
+      "source": "site",
+      "notes": "Lands index. Buy and Build phrases match the two spellings already used on the site.",
+      "kind": "hub",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 420,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "titled land in Abuja",
+        "titled land",
+        "Buy & Build",
+        "Buy and Build"
+      ]
+    },
+    {
+      "keyword": "estates in Abuja and Port Harcourt",
+      "variants": [
+        "Abuja and Port Harcourt",
+        "Abuja estates"
+      ],
+      "priority": 4,
+      "intent": "commercial",
+      "target": "/estates/",
+      "pages": [],
+      "source": "site",
+      "notes": "Estates index.",
+      "kind": "hub",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 400,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "estates in Abuja and Port Harcourt",
+        "Abuja and Port Harcourt"
+      ]
+    },
+    {
+      "keyword": "about Beyond Borders",
+      "variants": [
+        "our company"
+      ],
+      "priority": 8,
+      "intent": "navigational",
+      "target": "/our-company/",
+      "pages": [],
+      "source": "site",
+      "notes": "Company page.",
+      "kind": "company",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 480,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "about Beyond Borders",
+        "our company"
+      ]
+    },
+    {
+      "keyword": "buyer questions on homes and land",
+      "variants": [
+        "payment plans",
+        "buying a house or a plot"
+      ],
+      "priority": 7,
+      "intent": "informational",
+      "target": "/faqs/",
+      "pages": [],
+      "source": "site",
+      "notes": "FAQ page. Payment plans are answered here, not on a separate guide.",
+      "kind": "faq",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 480,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "payment plans",
+        "buying a house or a plot"
+      ]
+    },
+    {
+      "keyword": "Abuja and Port Harcourt offices",
+      "variants": [
+        "Jahi office",
+        "GRA Phase 2"
+      ],
+      "priority": 8,
+      "intent": "navigational",
+      "target": "/contact-us/",
+      "pages": [],
+      "source": "site",
+      "notes": "Contact page. Office names are the phrases used in the answer.",
+      "kind": "contact",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 280,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "GRA Phase 2",
+        "Jahi office"
+      ]
+    },
+    {
+      "keyword": "site inspection",
+      "variants": [
+        "book a site inspection",
+        "schedule an inspection"
+      ],
+      "priority": 6,
+      "intent": "transactional",
+      "target": "/schedule-an-inspection/",
+      "pages": [],
+      "source": "site",
+      "notes": "Inspection form. Excluded from the outbound-source rule.",
+      "kind": "inspection",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 200,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "book a site inspection",
+        "schedule an inspection",
+        "site inspection"
+      ]
+    },
+    {
+      "keyword": "construction notes",
+      "variants": [
+        "current offers"
+      ],
+      "priority": 9,
+      "intent": "informational",
+      "target": "/blog/",
+      "pages": [],
+      "source": "site",
+      "notes": "Blog index.",
+      "kind": "blog-index",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 280,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "current offers",
+        "construction notes"
+      ]
+    },
+    {
+      "keyword": "design and construction services",
+      "variants": [
+        "construction services"
+      ],
+      "priority": 9,
+      "intent": "commercial",
+      "target": "/our-projects/",
+      "pages": [],
+      "source": "site",
+      "notes": "Services index. Individual services keep their own phrases.",
+      "kind": "service-index",
+      "region": "ng",
+      "cluster": "service",
+      "words": 240,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "design and construction services",
+        "construction services"
+      ]
+    },
+    {
+      "keyword": "privacy notice",
+      "variants": [
+        "website forms"
+      ],
+      "priority": 20,
+      "intent": "navigational",
+      "target": "/privacy/",
+      "pages": [],
+      "source": "site",
+      "notes": "Privacy notice written from the live forms.",
+      "kind": "privacy",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 320,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "privacy notice",
+        "website forms"
+      ]
+    },
+    {
+      "keyword": "property enquiry",
+      "variants": [
+        "buyer qualification"
+      ],
+      "priority": 15,
+      "intent": "transactional",
+      "target": "/enquiry/",
+      "pages": [],
+      "source": "site",
+      "notes": "Focused enquiry landing. No site chrome, so it is a link target only.",
+      "kind": "enquiry",
+      "region": "ng",
+      "cluster": "hub",
+      "words": 160,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "property enquiry",
+        "buyer qualification"
+      ]
+    },
+    {
+      "keyword": "architectural design for Abuja homes",
+      "variants": [
+        "estate architecture"
+      ],
+      "priority": 16,
+      "intent": "commercial",
+      "target": "/our-projects/architectural-design/",
+      "pages": [],
+      "source": "site",
+      "notes": "Service page.",
+      "kind": "service",
+      "region": "ng",
+      "cluster": "service",
+      "words": 180,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "estate architecture",
+        "architectural design for Abuja homes"
+      ]
+    },
+    {
+      "keyword": "general construction for Abuja homes",
+      "variants": [
+        "building delivery"
+      ],
+      "priority": 16,
+      "intent": "commercial",
+      "target": "/our-projects/general-construction/",
+      "pages": [],
+      "source": "site",
+      "notes": "Service page.",
+      "kind": "service",
+      "region": "ng",
+      "cluster": "service",
+      "words": 160,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "building delivery",
+        "general construction for Abuja homes"
+      ]
+    },
+    {
+      "keyword": "interior design for Abuja homes",
+      "variants": [
+        "interior design"
+      ],
+      "priority": 16,
+      "intent": "commercial",
+      "target": "/our-projects/interior-design/",
+      "pages": [],
+      "source": "site",
+      "notes": "Service page.",
+      "kind": "service",
+      "region": "ng",
+      "cluster": "service",
+      "words": 140,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "interior design"
+      ]
+    },
+    {
+      "keyword": "flooring and roofing for Abuja homes",
+      "variants": [
+        "flooring and roofing"
+      ],
+      "priority": 16,
+      "intent": "commercial",
+      "target": "/our-projects/flooring-roofing/",
+      "pages": [],
+      "source": "site",
+      "notes": "Service page.",
+      "kind": "service",
+      "region": "ng",
+      "cluster": "service",
+      "words": 140,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "flooring and roofing"
+      ]
+    },
+    {
+      "keyword": "interior and exterior painting",
+      "variants": [
+        "estate-grade finishes"
+      ],
+      "priority": 16,
+      "intent": "commercial",
+      "target": "/our-projects/int-ext-painting/",
+      "pages": [],
+      "source": "site",
+      "notes": "Service page.",
+      "kind": "service",
+      "region": "ng",
+      "cluster": "service",
+      "words": 120,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "interior and exterior painting"
+      ]
+    },
+    {
+      "keyword": "White City Beverly homes",
+      "variants": [
+        "White City Beverly"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-white-city-beverly/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for White City Beverly.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 520,
+      "pair": "/lands-white-city-beverly/",
+      "soldOut": false,
+      "phrases": [
+        "White City Beverly homes",
+        "White City Beverly"
+      ]
+    },
+    {
+      "keyword": "White City Beverly plots",
+      "variants": [
+        "White City Beverly land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-white-city-beverly/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for White City Beverly.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 520,
+      "pair": "/houses-white-city-beverly/",
+      "soldOut": false,
+      "phrases": [
+        "White City Beverly plots",
+        "White City Beverly land"
+      ]
+    },
+    {
+      "keyword": "White City Savanah homes",
+      "variants": [
+        "White City Savanah"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-white-city-savanah/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for White City Savanah.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/lands-white-city-savanah/",
+      "soldOut": false,
+      "phrases": [
+        "White City Savanah homes",
+        "White City Savanah"
+      ]
+    },
+    {
+      "keyword": "White City Savanah plots",
+      "variants": [
+        "White City Savanah land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-white-city-savanah/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for White City Savanah.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/houses-white-city-savanah/",
+      "soldOut": false,
+      "phrases": [
+        "White City Savanah plots",
+        "White City Savanah land"
+      ]
+    },
+    {
+      "keyword": "White City Dallas homes",
+      "variants": [
+        "White City Dallas"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-white-city-dallas/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for White City Dallas.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/lands-white-city-dallas/",
+      "soldOut": false,
+      "phrases": [
+        "White City Dallas homes",
+        "White City Dallas"
+      ]
+    },
+    {
+      "keyword": "White City Dallas plots",
+      "variants": [
+        "White City Dallas land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-white-city-dallas/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for White City Dallas.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/houses-white-city-dallas/",
+      "soldOut": false,
+      "phrases": [
+        "White City Dallas plots",
+        "White City Dallas land"
+      ]
+    },
+    {
+      "keyword": "Royal City Beverly homes",
+      "variants": [
+        "Royal City Beverly"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-royal-city-beverly/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Royal City Beverly.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/lands-royal-city-beverly/",
+      "soldOut": false,
+      "phrases": [
+        "Royal City Beverly homes",
+        "Royal City Beverly"
+      ]
+    },
+    {
+      "keyword": "Royal City Beverly plots",
+      "variants": [
+        "Royal City Beverly land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-royal-city-beverly/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Royal City Beverly.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/houses-royal-city-beverly/",
+      "soldOut": false,
+      "phrases": [
+        "Royal City Beverly plots",
+        "Royal City Beverly land"
+      ]
+    },
+    {
+      "keyword": "Royal City Phase 1 homes",
+      "variants": [
+        "Royal City Phase 1"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-royal-city-phase-1/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Royal City Phase 1.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/lands-royal-city-phase-1/",
+      "soldOut": false,
+      "phrases": [
+        "Royal City Phase 1 homes",
+        "Royal City Phase 1"
+      ]
+    },
+    {
+      "keyword": "Royal City Phase 1 plots",
+      "variants": [
+        "Royal City Phase 1 land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-royal-city-phase-1/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Royal City Phase 1.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/houses-royal-city-phase-1/",
+      "soldOut": false,
+      "phrases": [
+        "Royal City Phase 1 plots",
+        "Royal City Phase 1 land"
+      ]
+    },
+    {
+      "keyword": "Royal City Dallas homes",
+      "variants": [
+        "Royal City Dallas"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-royal-city-dallas/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Royal City Dallas.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/lands-royal-city-dallas/",
+      "soldOut": false,
+      "phrases": [
+        "Royal City Dallas homes",
+        "Royal City Dallas"
+      ]
+    },
+    {
+      "keyword": "Royal City Dallas plots",
+      "variants": [
+        "Royal City Dallas land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-royal-city-dallas/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Royal City Dallas.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "idu",
+      "words": 450,
+      "pair": "/houses-royal-city-dallas/",
+      "soldOut": false,
+      "phrases": [
+        "Royal City Dallas plots",
+        "Royal City Dallas land"
+      ]
+    },
+    {
+      "keyword": "White City Aspen 1 homes",
+      "variants": [
+        "White City Aspen 1"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-white-city-aspen-1/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for White City Aspen 1.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "kuje",
+      "words": 450,
+      "pair": "/lands-white-city-aspen-1/",
+      "soldOut": false,
+      "phrases": [
+        "White City Aspen 1 homes",
+        "White City Aspen 1"
+      ]
+    },
+    {
+      "keyword": "White City Aspen 1 plots",
+      "variants": [
+        "White City Aspen 1 land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-white-city-aspen-1/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for White City Aspen 1.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "kuje",
+      "words": 450,
+      "pair": "/houses-white-city-aspen-1/",
+      "soldOut": false,
+      "phrases": [
+        "White City Aspen 1 plots",
+        "White City Aspen 1 land"
+      ]
+    },
+    {
+      "keyword": "White City Aspen 2 homes",
+      "variants": [
+        "White City Aspen 2"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-white-city-aspen-2/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for White City Aspen 2.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "kuje",
+      "words": 450,
+      "pair": "/lands-white-city-aspen-2/",
+      "soldOut": false,
+      "phrases": [
+        "White City Aspen 2 homes",
+        "White City Aspen 2"
+      ]
+    },
+    {
+      "keyword": "White City Aspen 2 plots",
+      "variants": [
+        "White City Aspen 2 land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-white-city-aspen-2/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for White City Aspen 2.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "kuje",
+      "words": 450,
+      "pair": "/houses-white-city-aspen-2/",
+      "soldOut": false,
+      "phrases": [
+        "White City Aspen 2 plots",
+        "White City Aspen 2 land"
+      ]
+    },
+    {
+      "keyword": "White Country Parks & Gardens homes",
+      "variants": [
+        "White Country Parks & Gardens"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-white-country-parks/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for White Country Parks & Gardens.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "ketti",
+      "words": 450,
+      "pair": "/lands-white-country-parks/",
+      "soldOut": false,
+      "phrases": [
+        "White Country Parks & Gardens homes",
+        "White Country Parks & Gardens"
+      ]
+    },
+    {
+      "keyword": "White Country Parks & Gardens plots",
+      "variants": [
+        "White Country Parks & Gardens land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-white-country-parks/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for White Country Parks & Gardens.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "ketti",
+      "words": 450,
+      "pair": "/houses-white-country-parks/",
+      "soldOut": false,
+      "phrases": [
+        "White Country Parks & Gardens plots",
+        "White Country Parks & Gardens land"
+      ]
+    },
+    {
+      "keyword": "KingsCity Davos 1&2 homes",
+      "variants": [
+        "KingsCity Davos 1&2"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-kingscity-davos/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for KingsCity Davos 1&2.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "katampe",
+      "words": 450,
+      "pair": "/lands-kingscity-davos/",
+      "soldOut": false,
+      "phrases": [
+        "KingsCity Davos 1&2 homes",
+        "KingsCity Davos 1&2"
+      ]
+    },
+    {
+      "keyword": "KingsCity Davos 1&2 plots",
+      "variants": [
+        "KingsCity Davos 1&2 land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-kingscity-davos/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for KingsCity Davos 1&2.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "katampe",
+      "words": 450,
+      "pair": "/houses-kingscity-davos/",
+      "soldOut": false,
+      "phrases": [
+        "KingsCity Davos 1&2 plots",
+        "KingsCity Davos 1&2 land"
+      ]
+    },
+    {
+      "keyword": "The White Court",
+      "variants": [
+        "The White Court homes"
+      ],
+      "priority": 14,
+      "intent": "commercial",
+      "target": "/houses-white-court/",
+      "pages": [],
+      "source": "site",
+      "notes": "Listing page for The White Court.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "jahi",
+      "words": 450,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "The White Court"
+      ]
+    },
+    {
+      "keyword": "Beyond Borders Lifecamp homes",
+      "variants": [
+        "Beyond Borders Lifecamp"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-beyond-borders-lifecamp/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Beyond Borders Lifecamp.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "lifecamp",
+      "words": 450,
+      "pair": "/lands-beyond-borders-lifecamp/",
+      "soldOut": false,
+      "phrases": [
+        "Beyond Borders Lifecamp homes",
+        "Beyond Borders Lifecamp"
+      ]
+    },
+    {
+      "keyword": "Beyond Borders Lifecamp plots",
+      "variants": [
+        "Beyond Borders Lifecamp land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-beyond-borders-lifecamp/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Beyond Borders Lifecamp.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "lifecamp",
+      "words": 450,
+      "pair": "/houses-beyond-borders-lifecamp/",
+      "soldOut": false,
+      "phrases": [
+        "Beyond Borders Lifecamp plots",
+        "Beyond Borders Lifecamp land"
+      ]
+    },
+    {
+      "keyword": "Beyond Borders Guzape homes",
+      "variants": [
+        "Beyond Borders Guzape"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-beyond-borders-guzape/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Beyond Borders Guzape. Sold out on the site, so the houses and lands indexes do not link the card.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "guzape",
+      "words": 450,
+      "pair": "/lands-beyond-borders-guzape/",
+      "soldOut": true,
+      "phrases": [
+        "Beyond Borders Guzape homes",
+        "Beyond Borders Guzape"
+      ]
+    },
+    {
+      "keyword": "Beyond Borders Guzape plots",
+      "variants": [
+        "Beyond Borders Guzape land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-beyond-borders-guzape/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Beyond Borders Guzape. Sold out on the site, so the houses and lands indexes do not link the card.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "guzape",
+      "words": 450,
+      "pair": "/houses-beyond-borders-guzape/",
+      "soldOut": true,
+      "phrases": [
+        "Beyond Borders Guzape plots",
+        "Beyond Borders Guzape land"
+      ]
+    },
+    {
+      "keyword": "Beyond Borders Jahi homes",
+      "variants": [
+        "Beyond Borders Jahi"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-beyond-borders-jahi/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Beyond Borders Jahi. Sold out on the site, so the houses and lands indexes do not link the card.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "jahi",
+      "words": 450,
+      "pair": "/lands-beyond-borders-jahi/",
+      "soldOut": true,
+      "phrases": [
+        "Beyond Borders Jahi homes",
+        "Beyond Borders Jahi"
+      ]
+    },
+    {
+      "keyword": "Beyond Borders Jahi plots",
+      "variants": [
+        "Beyond Borders Jahi land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-beyond-borders-jahi/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Beyond Borders Jahi. Sold out on the site, so the houses and lands indexes do not link the card.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "jahi",
+      "words": 450,
+      "pair": "/houses-beyond-borders-jahi/",
+      "soldOut": true,
+      "phrases": [
+        "Beyond Borders Jahi plots",
+        "Beyond Borders Jahi land"
+      ]
+    },
+    {
+      "keyword": "Kings City Manhattan Parks",
+      "variants": [
+        "Kings City Manhattan Parks plots"
+      ],
+      "priority": 14,
+      "intent": "commercial",
+      "target": "/lands-kingscity-manhattan/",
+      "pages": [],
+      "source": "site",
+      "notes": "Single listing page for Kings City Manhattan Parks.",
+      "kind": "estate-lands",
+      "region": "port-harcourt",
+      "cluster": "ph",
+      "words": 450,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "Kings City Manhattan Parks",
+        "Kings City Manhattan Parks plots"
+      ]
+    },
+    {
+      "keyword": "KingsCity Parks & Gardens",
+      "variants": [
+        "KingsCity Parks & Gardens plots"
+      ],
+      "priority": 14,
+      "intent": "commercial",
+      "target": "/lands-kingscity-parks-gardens/",
+      "pages": [],
+      "source": "site",
+      "notes": "Single listing page for KingsCity Parks & Gardens.",
+      "kind": "estate-lands",
+      "region": "port-harcourt",
+      "cluster": "ph",
+      "words": 450,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "KingsCity Parks & Gardens",
+        "KingsCity Parks & Gardens plots"
+      ]
+    },
+    {
+      "keyword": "Kingscity Los Angeles",
+      "variants": [
+        "Kingscity Los Angeles plots"
+      ],
+      "priority": 14,
+      "intent": "commercial",
+      "target": "/lands-kingscity-los-angeles/",
+      "pages": [],
+      "source": "site",
+      "notes": "Single listing page for Kingscity Los Angeles.",
+      "kind": "estate-lands",
+      "region": "port-harcourt",
+      "cluster": "ph",
+      "words": 450,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "Kingscity Los Angeles",
+        "Kingscity Los Angeles plots"
+      ]
+    },
+    {
+      "keyword": "Hectare O'Clock — Golden Abuja Land",
+      "variants": [
+        "Hectare O'Clock — Golden Abuja Land plots"
+      ],
+      "priority": 14,
+      "intent": "commercial",
+      "target": "/lands-hectare-abuja/",
+      "pages": [],
+      "source": "site",
+      "notes": "Single listing page for Hectare O'Clock — Golden Abuja Land.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "hectare",
+      "words": 450,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "Hectare O'Clock — Golden Abuja Land",
+        "Hectare O'Clock — Golden Abuja Land plots"
+      ]
+    },
+    {
+      "keyword": "Halaand Estate homes",
+      "variants": [
+        "Halaand Estate"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-halaand-estate/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for Halaand Estate.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "katampe",
+      "words": 450,
+      "pair": "/lands-halaand-estate/",
+      "soldOut": false,
+      "phrases": [
+        "Halaand Estate homes",
+        "Halaand Estate"
+      ]
+    },
+    {
+      "keyword": "Halaand Estate plots",
+      "variants": [
+        "Halaand Estate land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-halaand-estate/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for Halaand Estate.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "katampe",
+      "words": 450,
+      "pair": "/houses-halaand-estate/",
+      "soldOut": false,
+      "phrases": [
+        "Halaand Estate plots",
+        "Halaand Estate land"
+      ]
+    },
+    {
+      "keyword": "The Borderless — Beyond Twin Towers homes",
+      "variants": [
+        "The Borderless — Beyond Twin Towers"
+      ],
+      "priority": 12,
+      "intent": "commercial",
+      "target": "/houses-beyond-towers/",
+      "pages": [],
+      "source": "site",
+      "notes": "Houses page for The Borderless — Beyond Twin Towers.",
+      "kind": "estate-houses",
+      "region": "abuja",
+      "cluster": "jabi",
+      "words": 450,
+      "pair": "/lands-beyond-towers/",
+      "soldOut": false,
+      "phrases": [
+        "The Borderless — Beyond Twin Towers homes",
+        "The Borderless — Beyond Twin Towers"
+      ]
+    },
+    {
+      "keyword": "The Borderless — Beyond Twin Towers plots",
+      "variants": [
+        "The Borderless — Beyond Twin Towers land"
+      ],
+      "priority": 13,
+      "intent": "commercial",
+      "target": "/lands-beyond-towers/",
+      "pages": [],
+      "source": "site",
+      "notes": "Land page for The Borderless — Beyond Twin Towers.",
+      "kind": "estate-lands",
+      "region": "abuja",
+      "cluster": "jabi",
+      "words": 450,
+      "pair": "/houses-beyond-towers/",
+      "soldOut": false,
+      "phrases": [
+        "The Borderless — Beyond Twin Towers plots",
+        "The Borderless — Beyond Twin Towers land"
+      ]
+    },
+    {
+      "keyword": "International Convention Grounds",
+      "variants": [
+        "Airport Road auditorium"
+      ],
+      "priority": 14,
+      "intent": "commercial",
+      "target": "/houses-christ-embassy-convention/",
+      "pages": [],
+      "source": "site",
+      "notes": "Listing page for International Convention Grounds.",
+      "kind": "estate-houses",
+      "region": "port-harcourt",
+      "cluster": "ph",
+      "words": 450,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "International Convention Grounds",
+        "Airport Road auditorium"
+      ]
+    },
+    {
+      "keyword": "Silver duplex at White City Beverly",
+      "variants": [
+        "Silver 3-bedroom duplex"
+      ],
+      "priority": 11,
+      "intent": "commercial",
+      "target": "/white-city-beverly-silver-christmas-promo/",
+      "pages": [],
+      "source": "site",
+      "notes": "Christmas offer post. Price is the one published on the post.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 180,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "Silver duplex at White City Beverly"
+      ]
+    },
+    {
+      "keyword": "White City Beverly Christmas promo",
+      "variants": [
+        "50% off White City Beverly plots"
+      ],
+      "priority": 11,
+      "intent": "commercial",
+      "target": "/white-city-beverly-christmas-promo/",
+      "pages": [],
+      "source": "site",
+      "notes": "Christmas plot offer post.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 200,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "White City Beverly Christmas promo"
+      ]
+    },
+    {
+      "keyword": "choosing a general contractor",
+      "variants": [
+        "general contractor"
+      ],
+      "priority": 30,
+      "intent": "informational",
+      "target": "/5-points-to-consider-when-choosing-a-general-contractor/",
+      "pages": [],
+      "source": "site",
+      "notes": "Short 2018 post kept at its original URL.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 100,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "choosing a general contractor",
+        "general contractor"
+      ]
+    },
+    {
+      "keyword": "commercial construction trends",
+      "variants": [
+        "construction trends of 2018"
+      ],
+      "priority": 31,
+      "intent": "informational",
+      "target": "/commercial-construction-trends-of-2018-19/",
+      "pages": [],
+      "source": "site",
+      "notes": "Short 2018 post. The year stays in the variant so it is not presented as current advice.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 90,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "commercial construction trends",
+        "construction trends of 2018"
+      ]
+    },
+    {
+      "keyword": "AI in construction",
+      "variants": [
+        "digital tools on site"
+      ],
+      "priority": 32,
+      "intent": "informational",
+      "target": "/artificial-intelligence-meets-construction/",
+      "pages": [],
+      "source": "site",
+      "notes": "Short 2018 post.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 80,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "AI in construction",
+        "digital tools on site"
+      ]
+    },
+    {
+      "keyword": "BIM for small practices",
+      "variants": [
+        "building information modelling"
+      ],
+      "priority": 33,
+      "intent": "informational",
+      "target": "/how-to-integrate-bim-into-small-practices/",
+      "pages": [],
+      "source": "site",
+      "notes": "Short 2018 post.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 80,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "BIM for small practices",
+        "building information modelling"
+      ]
+    },
+    {
+      "keyword": "construction output and cashflow",
+      "variants": [
+        "buyer uncertainty"
+      ],
+      "priority": 34,
+      "intent": "informational",
+      "target": "/construction-output-slips-again/",
+      "pages": [],
+      "source": "site",
+      "notes": "Short 2018 post.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 80,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "construction output and cashflow",
+        "buyer uncertainty"
+      ]
+    },
+    {
+      "keyword": "construction cashflow",
+      "variants": [
+        "overdraft on a build"
+      ],
+      "priority": 35,
+      "intent": "informational",
+      "target": "/within-the-construction-industry-as-their-overdraft/",
+      "pages": [],
+      "source": "site",
+      "notes": "2017 post kept at its original URL.",
+      "kind": "blog",
+      "region": "ng",
+      "cluster": "blog",
+      "words": 120,
+      "pair": null,
+      "soldOut": false,
+      "phrases": [
+        "construction cashflow",
+        "overdraft on a build"
+      ]
+    }
+  ]
+}

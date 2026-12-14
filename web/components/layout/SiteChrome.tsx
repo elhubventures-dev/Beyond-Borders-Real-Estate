@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { PageMesh } from "@/components/seo/PageMesh";
 import { BackToTop } from "@/components/layout/BackToTop";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
 import { WhatsAppConcierge } from "@/components/layout/WhatsAppConcierge";
@@ -24,6 +25,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
     <>
       <Header />
       <main className="pb-20 md:pb-0">{children}</main>
+      <PageMesh path={path} />
       <Footer />
       <BackToTop />
       <WhatsAppConcierge />

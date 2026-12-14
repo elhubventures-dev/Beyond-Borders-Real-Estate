@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { UnitShowcase } from "@/components/sections/UnitShowcase";
 import { DownloadGate } from "@/components/ui/DownloadGate";
 import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
+import { linkifyText } from "@/lib/linkify";
 
 export function UnitPricing({
   title,
@@ -147,7 +148,15 @@ export function UnitPricing({
   );
 }
 
-export function FeatureList({ features }: { features: string[] }) {
+export function FeatureList({
+  features,
+  path,
+  linkUsed,
+}: {
+  features: string[];
+  path?: string;
+  linkUsed?: Set<string>;
+}) {
   if (!features.length) return null;
   return (
     <section className="bg-[#0b0f17] text-white py-16 md:py-20 border-y border-white/10">
@@ -173,7 +182,16 @@ export function FeatureList({ features }: { features: string[] }) {
               <svg className="h-5 w-5 shrink-0 text-bb-bronze mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
               </svg>
-              <span className="text-sm font-medium text-slate-200">{f}</span>
+              <span className="text-sm font-medium text-slate-200">
+                {path
+                  ? linkifyText(
+                      f,
+                      path,
+                      linkUsed,
+                      "underline decoration-white/50 underline-offset-2 hover:text-white",
+                    )
+                  : f}
+              </span>
             </li>
           ))}
         </ul>
@@ -182,7 +200,19 @@ export function FeatureList({ features }: { features: string[] }) {
   );
 }
 
-export function ProjectPageHeader({ project, kind }: { project: Project; kind: "houses" | "lands" }) {
+export function ProjectPageHeader({
+  project,
+  kind,
+  linkUsed,
+}: {
+  project: Project;
+  kind: "houses" | "lands";
+  linkUsed?: Set<string>;
+}) {
+  const path = kind === "houses" ? project.housesSlug : (project.landsSlug ?? project.housesSlug);
+  const summary =
+    project.summary ??
+    `${project.inspectionLabel} — Designed with modern architecture, durable infrastructure, and verified title documentation.`;
   return (
     <div className="border-b border-bb-border bg-gradient-to-b from-white via-bb-stone to-bb-cream">
       <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
@@ -229,10 +259,9 @@ export function ProjectPageHeader({ project, kind }: { project: Project; kind: "
                 Sold out
               </p>
             )}
-            {project.summary !== "" && (
+            {summary !== "" && (
               <p className="mt-2 text-base text-slate-600 max-w-2xl">
-                {project.summary ??
-                  `${project.inspectionLabel} — Designed with modern architecture, durable infrastructure, and verified title documentation.`}
+                {linkifyText(summary, path, linkUsed)}
               </p>
             )}
           </div>
@@ -511,7 +540,9 @@ export function PageHero({
         </h1>
         {subtitle && (
           <p className="mt-4 max-w-3xl text-base sm:text-lg text-slate-600 leading-relaxed">
-            {subtitle}
+            {crumbs && crumbs.length > 0
+              ? linkifyText(subtitle, crumbs[crumbs.length - 1].path)
+              : subtitle}
           </p>
         )}
       </div>

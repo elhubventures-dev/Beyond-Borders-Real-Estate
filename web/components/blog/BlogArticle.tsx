@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost } from "@/content/blog";
 import { publicImageSize } from "@/lib/public-image";
+import { linkifyText } from "@/lib/linkify";
 
 function formatDate(iso: string) {
   const [year, month, day] = iso.split("-").map(Number);
@@ -21,6 +22,8 @@ function readingMinutes(post: BlogPost) {
 
 export function BlogArticle({ post, posts }: { post: BlogPost; posts: BlogPost[] }) {
   const minutes = readingMinutes(post);
+  const linkUsed = new Set<string>();
+  const path = `/${post.slug}/`;
   const imageSize = post.image ? publicImageSize(post.image) : null;
 
   return (
@@ -64,7 +67,7 @@ export function BlogArticle({ post, posts }: { post: BlogPost; posts: BlogPost[]
 
           <div className="mt-8 max-w-3xl space-y-5 text-lg leading-8 text-slate-700">
             {post.body.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+              <p key={paragraph}>{linkifyText(paragraph, path, linkUsed)}</p>
             ))}
           </div>
 

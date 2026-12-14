@@ -1,0 +1,3205 @@
+{
+  "mode": "discovered",
+  "keywordHash": "0475706cf4ee91fe05bd353c605c042f302b5cbb6ec7dff18cd27057198ec98e",
+  "pages": {
+    "/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/faqs/",
+          "phrases": [
+            "payment plans",
+            "buying a house or a plot"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/contact-us/",
+          "anchor": "Abuja and Port Harcourt offices"
+        },
+        {
+          "href": "/enquiry/",
+          "anchor": "property enquiry"
+        },
+        {
+          "href": "/houses-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape homes"
+        },
+        {
+          "href": "/houses-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi homes"
+        },
+        {
+          "href": "/lands-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape plots"
+        },
+        {
+          "href": "/lands-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/5-points-to-consider-when-choosing-a-general-contractor/": {
+      "contextual": [
+        {
+          "href": "/blog/",
+          "phrases": [
+            "current offers",
+            "construction notes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/artificial-intelligence-meets-construction/",
+          "anchor": "AI in construction"
+        },
+        {
+          "href": "/commercial-construction-trends-of-2018-19/",
+          "anchor": "commercial construction trends"
+        },
+        {
+          "href": "/construction-output-slips-again/",
+          "anchor": "construction output and cashflow"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/artificial-intelligence-meets-construction/": {
+      "contextual": [
+        {
+          "href": "/blog/",
+          "phrases": [
+            "current offers",
+            "construction notes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/commercial-construction-trends-of-2018-19/",
+          "anchor": "commercial construction trends"
+        },
+        {
+          "href": "/construction-output-slips-again/",
+          "anchor": "construction output and cashflow"
+        },
+        {
+          "href": "/how-to-integrate-bim-into-small-practices/",
+          "anchor": "BIM for small practices"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/blog/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/commercial-construction-trends-of-2018-19/",
+          "anchor": "construction trends of 2018"
+        },
+        {
+          "href": "/construction-output-slips-again/",
+          "anchor": "buyer uncertainty"
+        },
+        {
+          "href": "/enquiry/",
+          "anchor": "property enquiry"
+        },
+        {
+          "href": "/how-to-integrate-bim-into-small-practices/",
+          "anchor": "BIM for small practices"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/commercial-construction-trends-of-2018-19/": {
+      "contextual": [
+        {
+          "href": "/blog/",
+          "phrases": [
+            "current offers",
+            "construction notes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/construction-output-slips-again/",
+          "anchor": "buyer uncertainty"
+        },
+        {
+          "href": "/how-to-integrate-bim-into-small-practices/",
+          "anchor": "BIM for small practices"
+        },
+        {
+          "href": "/white-city-beverly-christmas-promo/",
+          "anchor": "White City Beverly Christmas promo"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/construction-output-slips-again/": {
+      "contextual": [
+        {
+          "href": "/blog/",
+          "phrases": [
+            "current offers",
+            "construction notes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/how-to-integrate-bim-into-small-practices/",
+          "anchor": "building information modelling"
+        },
+        {
+          "href": "/white-city-beverly-christmas-promo/",
+          "anchor": "50% off White City Beverly plots"
+        },
+        {
+          "href": "/white-city-beverly-silver-christmas-promo/",
+          "anchor": "Silver duplex at White City Beverly"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/contact-us/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/enquiry/",
+          "anchor": "property enquiry"
+        },
+        {
+          "href": "/houses-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape"
+        },
+        {
+          "href": "/houses-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi homes"
+        },
+        {
+          "href": "/lands-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape plots"
+        },
+        {
+          "href": "/lands-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/enquiry/": {
+      "contextual": [],
+      "related": [],
+      "outbound": [],
+      "outboundExcluded": "Focused landing page. Links point here from other pages; this page does not render the mesh."
+    },
+    "/estates/": {
+      "contextual": [
+        {
+          "href": "/faqs/",
+          "phrases": [
+            "payment plans",
+            "buying a house or a plot"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape"
+        },
+        {
+          "href": "/houses-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi"
+        },
+        {
+          "href": "/lands-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape land"
+        },
+        {
+          "href": "/lands-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi land"
+        },
+        {
+          "href": "/our-company/",
+          "anchor": "about Beyond Borders"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/faqs/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        },
+        {
+          "href": "/schedule-an-inspection/",
+          "phrases": [
+            "book a site inspection",
+            "schedule an inspection",
+            "site inspection"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/contact-us/",
+          "anchor": "Abuja and Port Harcourt offices"
+        },
+        {
+          "href": "/enquiry/",
+          "anchor": "buyer qualification"
+        },
+        {
+          "href": "/our-company/",
+          "anchor": "about Beyond Borders"
+        },
+        {
+          "href": "/privacy/",
+          "anchor": "privacy notice"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-beyond-borders-guzape/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-beyond-borders-guzape/",
+          "phrases": [
+            "Beyond Borders Guzape plots",
+            "Beyond Borders Guzape land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi"
+        },
+        {
+          "href": "/houses-beyond-borders-lifecamp/",
+          "anchor": "Beyond Borders Lifecamp homes"
+        },
+        {
+          "href": "/houses-beyond-towers/",
+          "anchor": "The Borderless — Beyond Twin Towers homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-beyond-borders-jahi/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-beyond-borders-jahi/",
+          "phrases": [
+            "Beyond Borders Jahi plots",
+            "Beyond Borders Jahi land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-beyond-borders-lifecamp/",
+          "anchor": "Beyond Borders Lifecamp"
+        },
+        {
+          "href": "/houses-beyond-towers/",
+          "anchor": "The Borderless — Beyond Twin Towers"
+        },
+        {
+          "href": "/houses-white-court/",
+          "anchor": "The White Court"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-beyond-borders-lifecamp/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-beyond-borders-lifecamp/",
+          "phrases": [
+            "Beyond Borders Lifecamp plots",
+            "Beyond Borders Lifecamp land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-beyond-towers/",
+          "anchor": "The Borderless — Beyond Twin Towers"
+        },
+        {
+          "href": "/houses-christ-embassy-convention/",
+          "anchor": "International Convention Grounds"
+        },
+        {
+          "href": "/houses-halaand-estate/",
+          "anchor": "Halaand Estate homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-beyond-towers/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-beyond-towers/",
+          "phrases": [
+            "The Borderless — Beyond Twin Towers plots",
+            "The Borderless — Beyond Twin Towers land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-christ-embassy-convention/",
+          "anchor": "International Convention Grounds"
+        },
+        {
+          "href": "/houses-halaand-estate/",
+          "anchor": "Halaand Estate homes"
+        },
+        {
+          "href": "/houses-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2 homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-christ-embassy-convention/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/lands-kingscity-los-angeles/",
+          "anchor": "Kingscity Los Angeles"
+        },
+        {
+          "href": "/lands-kingscity-manhattan/",
+          "anchor": "Kings City Manhattan Parks"
+        },
+        {
+          "href": "/lands-kingscity-parks-gardens/",
+          "anchor": "KingsCity Parks & Gardens"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-halaand-estate/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-halaand-estate/",
+          "phrases": [
+            "Halaand Estate plots",
+            "Halaand Estate land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2"
+        },
+        {
+          "href": "/houses-royal-city-beverly/",
+          "anchor": "Royal City Beverly homes"
+        },
+        {
+          "href": "/lands-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2 plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-kingscity-davos/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-kingscity-davos/",
+          "phrases": [
+            "KingsCity Davos 1&2 plots",
+            "KingsCity Davos 1&2 land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-halaand-estate/",
+          "anchor": "Halaand Estate"
+        },
+        {
+          "href": "/houses-royal-city-beverly/",
+          "anchor": "Royal City Beverly homes"
+        },
+        {
+          "href": "/lands-halaand-estate/",
+          "anchor": "Halaand Estate plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-royal-city-beverly/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-royal-city-beverly/",
+          "phrases": [
+            "Royal City Beverly plots",
+            "Royal City Beverly land"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-royal-city-dallas/",
+          "anchor": "Royal City Dallas homes"
+        },
+        {
+          "href": "/houses-royal-city-phase-1/",
+          "anchor": "Royal City Phase 1 homes"
+        },
+        {
+          "href": "/houses-white-city-dallas/",
+          "anchor": "White City Dallas homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-royal-city-dallas/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-royal-city-dallas/",
+          "phrases": [
+            "Royal City Dallas plots",
+            "Royal City Dallas land"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-royal-city-phase-1/",
+          "anchor": "Royal City Phase 1"
+        },
+        {
+          "href": "/houses-white-city-dallas/",
+          "anchor": "White City Dallas homes"
+        },
+        {
+          "href": "/houses-white-city-savanah/",
+          "anchor": "White City Savanah homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-royal-city-phase-1/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-royal-city-phase-1/",
+          "phrases": [
+            "Royal City Phase 1 plots",
+            "Royal City Phase 1 land"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-city-dallas/",
+          "anchor": "White City Dallas"
+        },
+        {
+          "href": "/houses-white-city-savanah/",
+          "anchor": "White City Savanah homes"
+        },
+        {
+          "href": "/lands-royal-city-beverly/",
+          "anchor": "Royal City Beverly plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-city-aspen-1/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-white-city-aspen-1/",
+          "phrases": [
+            "White City Aspen 1 plots",
+            "White City Aspen 1 land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-city-aspen-2/",
+          "anchor": "White City Aspen 2 homes"
+        },
+        {
+          "href": "/houses-white-city-beverly/",
+          "anchor": "White City Beverly homes"
+        },
+        {
+          "href": "/lands-white-city-aspen-2/",
+          "anchor": "White City Aspen 2 plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-city-aspen-2/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-white-city-aspen-2/",
+          "phrases": [
+            "White City Aspen 2 plots",
+            "White City Aspen 2 land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-city-aspen-1/",
+          "anchor": "White City Aspen 1 homes"
+        },
+        {
+          "href": "/houses-white-city-beverly/",
+          "anchor": "White City Beverly"
+        },
+        {
+          "href": "/lands-white-city-aspen-1/",
+          "anchor": "White City Aspen 1 plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-city-beverly/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-city-dallas/",
+          "anchor": "White City Dallas"
+        },
+        {
+          "href": "/houses-white-city-savanah/",
+          "anchor": "White City Savanah"
+        },
+        {
+          "href": "/lands-royal-city-beverly/",
+          "anchor": "Royal City Beverly plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-city-dallas/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        },
+        {
+          "href": "/lands-white-city-dallas/",
+          "phrases": [
+            "White City Dallas plots",
+            "White City Dallas land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-city-savanah/",
+          "anchor": "White City Savanah"
+        },
+        {
+          "href": "/lands-royal-city-beverly/",
+          "anchor": "Royal City Beverly land"
+        },
+        {
+          "href": "/lands-royal-city-dallas/",
+          "anchor": "Royal City Dallas plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-city-savanah/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        },
+        {
+          "href": "/lands-white-city-savanah/",
+          "phrases": [
+            "White City Savanah plots",
+            "White City Savanah land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/lands-royal-city-beverly/",
+          "anchor": "Royal City Beverly land"
+        },
+        {
+          "href": "/lands-royal-city-dallas/",
+          "anchor": "Royal City Dallas land"
+        },
+        {
+          "href": "/lands-royal-city-phase-1/",
+          "anchor": "Royal City Phase 1 plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-country-parks/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands-white-country-parks/",
+          "phrases": [
+            "White Country Parks & Gardens plots",
+            "White Country Parks & Gardens land"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-court/",
+          "anchor": "The White Court homes"
+        },
+        {
+          "href": "/how-to-integrate-bim-into-small-practices/",
+          "anchor": "building information modelling"
+        },
+        {
+          "href": "/lands-beyond-borders-guzape/",
+          "anchor": "Beyond Borders Guzape land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses-white-court/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi"
+        },
+        {
+          "href": "/how-to-integrate-bim-into-small-practices/",
+          "anchor": "building information modelling"
+        },
+        {
+          "href": "/lands-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/houses/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/faqs/",
+          "phrases": [
+            "payment plans",
+            "buying a house or a plot"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/houses-white-country-parks/",
+          "anchor": "White Country Parks & Gardens homes"
+        },
+        {
+          "href": "/our-company/",
+          "anchor": "our company"
+        },
+        {
+          "href": "/privacy/",
+          "anchor": "privacy notice"
+        },
+        {
+          "href": "/schedule-an-inspection/",
+          "anchor": "site inspection"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/how-to-integrate-bim-into-small-practices/": {
+      "contextual": [
+        {
+          "href": "/blog/",
+          "phrases": [
+            "current offers",
+            "construction notes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "smart homes in Abuja and Port Harcourt"
+        },
+        {
+          "href": "/white-city-beverly-christmas-promo/",
+          "anchor": "50% off White City Beverly plots"
+        },
+        {
+          "href": "/white-city-beverly-silver-christmas-promo/",
+          "anchor": "Silver 3-bedroom duplex"
+        },
+        {
+          "href": "/within-the-construction-industry-as-their-overdraft/",
+          "anchor": "construction cashflow"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-beyond-borders-guzape/": {
+      "contextual": [
+        {
+          "href": "/houses-beyond-borders-guzape/",
+          "phrases": [
+            "Beyond Borders Guzape homes",
+            "Beyond Borders Guzape"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/lands-beyond-borders-jahi/",
+          "anchor": "Beyond Borders Jahi land"
+        },
+        {
+          "href": "/lands-beyond-borders-lifecamp/",
+          "anchor": "Beyond Borders Lifecamp plots"
+        },
+        {
+          "href": "/lands-beyond-towers/",
+          "anchor": "The Borderless — Beyond Twin Towers plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-beyond-borders-jahi/": {
+      "contextual": [
+        {
+          "href": "/houses-beyond-borders-jahi/",
+          "phrases": [
+            "Beyond Borders Jahi homes",
+            "Beyond Borders Jahi"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/houses-white-court/",
+          "anchor": "The White Court homes"
+        },
+        {
+          "href": "/lands-beyond-borders-lifecamp/",
+          "anchor": "Beyond Borders Lifecamp land"
+        },
+        {
+          "href": "/lands-beyond-towers/",
+          "anchor": "The Borderless — Beyond Twin Towers land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-beyond-borders-lifecamp/": {
+      "contextual": [
+        {
+          "href": "/houses-beyond-borders-lifecamp/",
+          "phrases": [
+            "Beyond Borders Lifecamp homes",
+            "Beyond Borders Lifecamp"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/lands-beyond-towers/",
+          "anchor": "The Borderless — Beyond Twin Towers land"
+        },
+        {
+          "href": "/lands-halaand-estate/",
+          "anchor": "Halaand Estate plots"
+        },
+        {
+          "href": "/lands-hectare-abuja/",
+          "anchor": "Hectare O'Clock — Golden Abuja Land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-beyond-towers/": {
+      "contextual": [
+        {
+          "href": "/houses-beyond-towers/",
+          "phrases": [
+            "The Borderless — Beyond Twin Towers homes",
+            "The Borderless — Beyond Twin Towers"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/lands-halaand-estate/",
+          "anchor": "Halaand Estate land"
+        },
+        {
+          "href": "/lands-hectare-abuja/",
+          "anchor": "Hectare O'Clock — Golden Abuja Land plots"
+        },
+        {
+          "href": "/lands-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2 plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-halaand-estate/": {
+      "contextual": [
+        {
+          "href": "/houses-halaand-estate/",
+          "phrases": [
+            "Halaand Estate homes",
+            "Halaand Estate"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/houses-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2"
+        },
+        {
+          "href": "/lands-hectare-abuja/",
+          "anchor": "Hectare O'Clock — Golden Abuja Land plots"
+        },
+        {
+          "href": "/lands-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2 land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-hectare-abuja/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/lands-kingscity-davos/",
+          "anchor": "KingsCity Davos 1&2 land"
+        },
+        {
+          "href": "/lands-kingscity-los-angeles/",
+          "anchor": "Kingscity Los Angeles"
+        },
+        {
+          "href": "/lands-kingscity-manhattan/",
+          "anchor": "Kings City Manhattan Parks"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-kingscity-davos/": {
+      "contextual": [
+        {
+          "href": "/houses-kingscity-davos/",
+          "phrases": [
+            "KingsCity Davos 1&2 homes",
+            "KingsCity Davos 1&2"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/houses-halaand-estate/",
+          "anchor": "Halaand Estate"
+        },
+        {
+          "href": "/lands-halaand-estate/",
+          "anchor": "Halaand Estate land"
+        },
+        {
+          "href": "/lands-kingscity-los-angeles/",
+          "anchor": "Kingscity Los Angeles plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-kingscity-los-angeles/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/houses-christ-embassy-convention/",
+          "anchor": "Airport Road auditorium"
+        },
+        {
+          "href": "/lands-kingscity-manhattan/",
+          "anchor": "Kings City Manhattan Parks plots"
+        },
+        {
+          "href": "/lands-kingscity-parks-gardens/",
+          "anchor": "KingsCity Parks & Gardens plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-kingscity-manhattan/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/houses-christ-embassy-convention/",
+          "anchor": "Airport Road auditorium"
+        },
+        {
+          "href": "/lands-kingscity-los-angeles/",
+          "anchor": "Kingscity Los Angeles plots"
+        },
+        {
+          "href": "/lands-kingscity-parks-gardens/",
+          "anchor": "KingsCity Parks & Gardens plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-kingscity-parks-gardens/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/houses-christ-embassy-convention/",
+          "anchor": "Airport Road auditorium"
+        },
+        {
+          "href": "/lands-kingscity-los-angeles/",
+          "anchor": "Kingscity Los Angeles plots"
+        },
+        {
+          "href": "/lands-kingscity-manhattan/",
+          "anchor": "Kings City Manhattan Parks plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-royal-city-beverly/": {
+      "contextual": [
+        {
+          "href": "/houses-royal-city-beverly/",
+          "phrases": [
+            "Royal City Beverly homes",
+            "Royal City Beverly"
+          ]
+        },
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/lands-royal-city-dallas/",
+          "anchor": "Royal City Dallas land"
+        },
+        {
+          "href": "/lands-royal-city-phase-1/",
+          "anchor": "Royal City Phase 1 land"
+        },
+        {
+          "href": "/lands-white-city-dallas/",
+          "anchor": "White City Dallas plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-royal-city-dallas/": {
+      "contextual": [
+        {
+          "href": "/houses-royal-city-dallas/",
+          "phrases": [
+            "Royal City Dallas homes",
+            "Royal City Dallas"
+          ]
+        },
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/lands-royal-city-phase-1/",
+          "anchor": "Royal City Phase 1 land"
+        },
+        {
+          "href": "/lands-white-city-dallas/",
+          "anchor": "White City Dallas plots"
+        },
+        {
+          "href": "/lands-white-city-savanah/",
+          "anchor": "White City Savanah plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-royal-city-phase-1/": {
+      "contextual": [
+        {
+          "href": "/houses-royal-city-phase-1/",
+          "phrases": [
+            "Royal City Phase 1 homes",
+            "Royal City Phase 1"
+          ]
+        },
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/houses-royal-city-beverly/",
+          "anchor": "Royal City Beverly homes"
+        },
+        {
+          "href": "/lands-white-city-dallas/",
+          "anchor": "White City Dallas land"
+        },
+        {
+          "href": "/lands-white-city-savanah/",
+          "anchor": "White City Savanah plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-white-city-aspen-1/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-aspen-1/",
+          "phrases": [
+            "White City Aspen 1 homes",
+            "White City Aspen 1"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/houses-white-city-aspen-2/",
+          "anchor": "White City Aspen 2"
+        },
+        {
+          "href": "/lands-white-city-aspen-2/",
+          "anchor": "White City Aspen 2 land"
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "anchor": "White City Beverly plots"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-white-city-aspen-2/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-aspen-2/",
+          "phrases": [
+            "White City Aspen 2 homes",
+            "White City Aspen 2"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/houses-white-city-aspen-1/",
+          "anchor": "White City Aspen 1"
+        },
+        {
+          "href": "/lands-white-city-aspen-1/",
+          "anchor": "White City Aspen 1 land"
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "anchor": "White City Beverly land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-white-city-beverly/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/houses-royal-city-beverly/",
+          "anchor": "Royal City Beverly"
+        },
+        {
+          "href": "/lands-white-city-dallas/",
+          "anchor": "White City Dallas land"
+        },
+        {
+          "href": "/lands-white-city-savanah/",
+          "anchor": "White City Savanah land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-white-city-dallas/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/houses-white-city-dallas/",
+          "phrases": [
+            "White City Dallas homes",
+            "White City Dallas"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/houses-royal-city-beverly/",
+          "anchor": "Royal City Beverly"
+        },
+        {
+          "href": "/houses-royal-city-dallas/",
+          "anchor": "Royal City Dallas"
+        },
+        {
+          "href": "/lands-white-city-savanah/",
+          "anchor": "White City Savanah land"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-white-city-savanah/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        },
+        {
+          "href": "/houses-white-city-savanah/",
+          "phrases": [
+            "White City Savanah homes",
+            "White City Savanah"
+          ]
+        },
+        {
+          "href": "/lands-white-city-beverly/",
+          "phrases": [
+            "White City Beverly plots",
+            "White City Beverly land"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/houses-royal-city-beverly/",
+          "anchor": "Royal City Beverly"
+        },
+        {
+          "href": "/houses-royal-city-dallas/",
+          "anchor": "Royal City Dallas"
+        },
+        {
+          "href": "/houses-royal-city-phase-1/",
+          "anchor": "Royal City Phase 1"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands-white-country-parks/": {
+      "contextual": [
+        {
+          "href": "/houses-white-country-parks/",
+          "phrases": [
+            "White Country Parks & Gardens homes",
+            "White Country Parks & Gardens"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/our-company/",
+          "anchor": "our company"
+        },
+        {
+          "href": "/our-projects/",
+          "anchor": "construction services"
+        },
+        {
+          "href": "/our-projects/architectural-design/",
+          "anchor": "architectural design for Abuja homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/lands/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/faqs/",
+          "phrases": [
+            "payment plans",
+            "buying a house or a plot"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/houses-white-country-parks/",
+          "anchor": "White Country Parks & Gardens"
+        },
+        {
+          "href": "/our-company/",
+          "anchor": "our company"
+        },
+        {
+          "href": "/privacy/",
+          "anchor": "website forms"
+        },
+        {
+          "href": "/schedule-an-inspection/",
+          "anchor": "site inspection"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-company/": {
+      "contextual": [
+        {
+          "href": "/estates/",
+          "phrases": [
+            "estates in Abuja and Port Harcourt",
+            "Abuja and Port Harcourt"
+          ]
+        },
+        {
+          "href": "/faqs/",
+          "phrases": [
+            "payment plans",
+            "buying a house or a plot"
+          ]
+        },
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/contact-us/",
+          "anchor": "Jahi office"
+        },
+        {
+          "href": "/lands-white-country-parks/",
+          "anchor": "White Country Parks & Gardens land"
+        },
+        {
+          "href": "/privacy/",
+          "anchor": "website forms"
+        },
+        {
+          "href": "/schedule-an-inspection/",
+          "anchor": "book a site inspection"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-projects/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/our-projects/architectural-design/",
+          "anchor": "architectural design for Abuja homes"
+        },
+        {
+          "href": "/our-projects/flooring-roofing/",
+          "anchor": "flooring and roofing for Abuja homes"
+        },
+        {
+          "href": "/our-projects/general-construction/",
+          "anchor": "general construction for Abuja homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-projects/architectural-design/": {
+      "contextual": [
+        {
+          "href": "/our-projects/",
+          "phrases": [
+            "design and construction services",
+            "construction services"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/our-projects/flooring-roofing/",
+          "anchor": "flooring and roofing for Abuja homes"
+        },
+        {
+          "href": "/our-projects/general-construction/",
+          "anchor": "general construction for Abuja homes"
+        },
+        {
+          "href": "/our-projects/int-ext-painting/",
+          "anchor": "interior and exterior painting"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-projects/flooring-roofing/": {
+      "contextual": [
+        {
+          "href": "/our-projects/",
+          "phrases": [
+            "design and construction services",
+            "construction services"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/our-projects/general-construction/",
+          "anchor": "building delivery"
+        },
+        {
+          "href": "/our-projects/int-ext-painting/",
+          "anchor": "estate-grade finishes"
+        },
+        {
+          "href": "/our-projects/interior-design/",
+          "anchor": "interior design for Abuja homes"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-projects/general-construction/": {
+      "contextual": [
+        {
+          "href": "/our-projects/",
+          "phrases": [
+            "design and construction services",
+            "construction services"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/our-projects/architectural-design/",
+          "anchor": "estate architecture"
+        },
+        {
+          "href": "/our-projects/int-ext-painting/",
+          "anchor": "estate-grade finishes"
+        },
+        {
+          "href": "/our-projects/interior-design/",
+          "anchor": "interior design"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-projects/int-ext-painting/": {
+      "contextual": [
+        {
+          "href": "/our-projects/",
+          "phrases": [
+            "design and construction services",
+            "construction services"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/our-projects/architectural-design/",
+          "anchor": "estate architecture"
+        },
+        {
+          "href": "/our-projects/flooring-roofing/",
+          "anchor": "flooring and roofing"
+        },
+        {
+          "href": "/our-projects/interior-design/",
+          "anchor": "interior design"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/our-projects/interior-design/": {
+      "contextual": [
+        {
+          "href": "/our-projects/",
+          "phrases": [
+            "design and construction services",
+            "construction services"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/our-projects/architectural-design/",
+          "anchor": "estate architecture"
+        },
+        {
+          "href": "/our-projects/flooring-roofing/",
+          "anchor": "flooring and roofing"
+        },
+        {
+          "href": "/our-projects/general-construction/",
+          "anchor": "building delivery"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/privacy/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        },
+        {
+          "href": "/lands/",
+          "phrases": [
+            "titled land in Abuja",
+            "titled land",
+            "Buy & Build",
+            "Buy and Build"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/contact-us/",
+          "anchor": "GRA Phase 2"
+        },
+        {
+          "href": "/enquiry/",
+          "anchor": "buyer qualification"
+        },
+        {
+          "href": "/schedule-an-inspection/",
+          "anchor": "schedule an inspection"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://ndpc.gov.ng/",
+          "anchor": "Nigeria Data Protection Commission"
+        },
+        {
+          "href": "https://ndpc.gov.ng/about-us/",
+          "anchor": "About the Nigeria Data Protection Commission"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/schedule-an-inspection/": {
+      "contextual": [
+        {
+          "href": "/houses/",
+          "phrases": [
+            "smart homes for sale in Abuja",
+            "Abuja smart homes",
+            "smart homes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/contact-us/",
+          "anchor": "Jahi office"
+        },
+        {
+          "href": "/enquiry/",
+          "anchor": "buyer qualification"
+        },
+        {
+          "href": "/estates/",
+          "anchor": "Abuja and Port Harcourt"
+        }
+      ],
+      "outbound": [],
+      "outboundExcluded": "Inspection booking form. Land-title sources sit on the estate pages."
+    },
+    "/white-city-beverly-christmas-promo/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate Ltd"
+        },
+        {
+          "href": "/5-points-to-consider-when-choosing-a-general-contractor/",
+          "anchor": "choosing a general contractor"
+        },
+        {
+          "href": "/white-city-beverly-silver-christmas-promo/",
+          "anchor": "Silver 3-bedroom duplex"
+        },
+        {
+          "href": "/within-the-construction-industry-as-their-overdraft/",
+          "anchor": "overdraft on a build"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/white-city-beverly-silver-christmas-promo/": {
+      "contextual": [
+        {
+          "href": "/houses-white-city-beverly/",
+          "phrases": [
+            "White City Beverly homes",
+            "White City Beverly"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders"
+        },
+        {
+          "href": "/5-points-to-consider-when-choosing-a-general-contractor/",
+          "anchor": "general contractor"
+        },
+        {
+          "href": "/artificial-intelligence-meets-construction/",
+          "anchor": "digital tools on site"
+        },
+        {
+          "href": "/within-the-construction-industry-as-their-overdraft/",
+          "anchor": "overdraft on a build"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    },
+    "/within-the-construction-industry-as-their-overdraft/": {
+      "contextual": [
+        {
+          "href": "/blog/",
+          "phrases": [
+            "current offers",
+            "construction notes"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "href": "/",
+          "anchor": "Beyond Borders Real Estate"
+        },
+        {
+          "href": "/5-points-to-consider-when-choosing-a-general-contractor/",
+          "anchor": "general contractor"
+        },
+        {
+          "href": "/artificial-intelligence-meets-construction/",
+          "anchor": "digital tools on site"
+        },
+        {
+          "href": "/commercial-construction-trends-of-2018-19/",
+          "anchor": "construction trends of 2018"
+        }
+      ],
+      "outbound": [
+        {
+          "href": "https://fcda.gov.ng/",
+          "anchor": "Federal Capital Development Authority"
+        },
+        {
+          "href": "https://agis.fcta.gov.ng/fctlands/",
+          "anchor": "Abuja Geographic Information Systems"
+        }
+      ],
+      "outboundExcluded": null
+    }
+  }
+}

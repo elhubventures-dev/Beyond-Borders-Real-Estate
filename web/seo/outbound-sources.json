@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-14",
+  "note": "Official pages checked with an HTTPS HEAD request on 14 December 2026. Anchors are the organisation names, not this site's keywords. Social and WhatsApp links are not in this list.",
+  "excluded": [
+    {
+      "path": "/enquiry/",
+      "reason": "Focused enquiry form with no site chrome. Land-title sources sit on the estate and guide pages."
+    },
+    {
+      "path": "/schedule-an-inspection/",
+      "reason": "Inspection booking form. Land-title sources sit on the estate pages."
+    },
+    {
+      "path": "/email-preview/",
+      "reason": "Noindex preview. Not part of the public link graph."
+    }
+  ],
+  "sets": {
+    "land": [
+      {
+        "id": "fcda",
+        "domain": "fcda.gov.ng",
+        "url": "https://fcda.gov.ng/",
+        "anchor": "Federal Capital Development Authority",
+        "topic": "Abuja planning and development",
+        "lastVerified": "2026-12-14",
+        "status": 200
+      },
+      {
+        "id": "agis",
+        "domain": "agis.fcta.gov.ng",
+        "url": "https://agis.fcta.gov.ng/fctlands/",
+        "anchor": "Abuja Geographic Information Systems",
+        "topic": "FCT land records and title services",
+        "lastVerified": "2026-12-14",
+        "status": 200
+      }
+    ],
+    "privacy": [
+      {
+        "id": "ndpc",
+        "domain": "ndpc.gov.ng",
+        "url": "https://ndpc.gov.ng/",
+        "anchor": "Nigeria Data Protection Commission",
+        "topic": "Personal data protection in Nigeria",
+        "lastVerified": "2026-12-14",
+        "status": 200
+      },
+      {
+        "id": "ndpc-about",
+        "domain": "ndpc.gov.ng",
+        "url": "https://ndpc.gov.ng/about-us/",
+        "anchor": "About the Nigeria Data Protection Commission",
+        "topic": "The commission's role",
+        "lastVerified": "2026-12-14",
+        "status": 200
+      }
+    ]
+  }
+}

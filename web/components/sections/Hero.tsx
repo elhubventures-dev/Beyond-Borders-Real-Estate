@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { useCallback, useRef, useState } from "react";
 import { homeHero } from "@/content/pages";
 import { TourDialog } from "@/components/sections/TourDialog";
+import { linkifyText } from "@/lib/linkify";
 
 export function Hero() {
   const reduceMotion = useReducedMotion();
@@ -45,7 +46,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-md text-base leading-relaxed text-slate-500 sm:text-[17px]">
-            {homeHero.body}
+            {linkifyText(homeHero.body, "/")}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4 sm:gap-5">

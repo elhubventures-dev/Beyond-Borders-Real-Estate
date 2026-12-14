@@ -1,0 +1,28 @@
+{
+  "mode": "suggestions",
+  "updatedAt": "2026-12-14",
+  "note": "Phrases seen on other Abuja estate sites in December 2026. They are not used as anchors because this site has no page that is the best answer. Briefs already live in docs/seo/content-briefs.md.",
+  "suggestions": [
+    {
+      "keyword": "certificate of occupancy in Abuja",
+      "variants": ["C of O Abuja", "FCDA C of O"],
+      "why": "Competing estate pages lead with Certificate of Occupancy. Beyond Borders pages say FCDA-approved layouts and AGIS titles, and do not have a page that explains title types.",
+      "evidence": "Public pages from Syrol Homes, Pureheart Homes, and Cynosure Realty (December 2026) use C of O as a primary phrase.",
+      "brief": "docs/seo/content-briefs.md"
+    },
+    {
+      "keyword": "smart city plots in Abuja",
+      "variants": ["smart city Kuje", "solar smart estate Abuja"],
+      "why": "Other developers use smart-city wording. This site's matching pages are the smart-home and Aspen estate pages, which do not use that phrase.",
+      "evidence": "Wisdom Kwati Future City and Rayonner Suncity Green describe smart-city or solar estates in Kuje and Karshi.",
+      "brief": "docs/seo/content-briefs.md"
+    },
+    {
+      "keyword": "payment plan for land in Abuja",
+      "variants": ["instalment plots Abuja"],
+      "why": "The FAQ says payment plans exist and tells buyers to confirm terms. There is no page with a plan table.",
+      "evidence": "On-site FAQ answer under Buying with Beyond Borders.",
+      "brief": "docs/seo/content-briefs.md"
+    }
+  ]
+}

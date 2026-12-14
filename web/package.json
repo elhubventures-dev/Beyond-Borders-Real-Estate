@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build",
+    "links:build": "node scripts/links-build.mjs",
+    "links:check": "node scripts/links-check.mjs",
+    "build": "node scripts/links-build.mjs && next build",
     "start": "next start",
     "lint": "eslint"
   },
