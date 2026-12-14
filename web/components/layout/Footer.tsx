@@ -166,8 +166,11 @@ export function Footer() {
         {/* Bottom Sub-footer */}
         <div className="mt-16 border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} {site.legalName}. All rights reserved.</p>
-          <p>
-            Architectural Design • Master-Planned Communities • Infrastructure Engineering
+          <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+            <Link href="/privacy/" className="hover:text-white">
+              Privacy
+            </Link>
+            <span>Architectural Design • Master-Planned Communities • Infrastructure Engineering</span>
           </p>
         </div>
       </div>

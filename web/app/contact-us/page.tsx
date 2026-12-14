@@ -1,23 +1,27 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
+import { pageAnswers } from "@/content/pages";
 import { ContactForm } from "@/components/sections/ContactForm";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero } from "@/components/sections/ProjectParts";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
+import { contactPageJsonLd } from "@/lib/schema";
 import { DownloadGate } from "@/components/ui/DownloadGate";
 import { site } from "@/content/site";
 
-const seo = getSeo("/contact-us/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/contact-us/") },
-};
+export const metadata = pageMetadata("/contact-us/");
 
 export default function ContactPage() {
   return (
     <>
-      <PageHero title="Contact Us" subtitle="We love to hear from you." />
+      <JsonLd data={contactPageJsonLd()} />
+      <PageHero
+        title={pageAnswers.contact.title}
+        subtitle={pageAnswers.contact.answer}
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: pageAnswers.contact.title, path: "/contact-us/" },
+        ]}
+      />
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-2">
         <div>
           <h2 className="font-display text-2xl">Our office addresses</h2>

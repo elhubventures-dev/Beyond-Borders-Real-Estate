@@ -1,5 +1,7 @@
 import { BrandGallery } from "@/components/sections/BrandGallery";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { VideoBand } from "@/components/sections/VideoBand";
+import { listingJsonLd } from "@/lib/schema";
 import {
   CTABand,
   EstateFaqs,
@@ -39,8 +41,10 @@ function ProjectVideos({ project }: { project: Project }) {
 export function HousesProjectBody({ project }: { project: Project }) {
   const units = project.houses.length > 0 ? project.houses : (project.lands ?? []);
   const kind = project.houses.length > 0 ? "houses" : "lands";
+  const path = kind === "houses" ? project.housesSlug : (project.landsSlug ?? project.housesSlug);
   return (
     <>
+      <JsonLd data={listingJsonLd(project, units, path)} />
       <ProjectPageHeader project={project} kind={kind} />
       <UnitPricing
         title={
@@ -76,6 +80,7 @@ export function LandsProjectBody({ project }: { project: Project }) {
   const lands = project.lands ?? [];
   return (
     <>
+      <JsonLd data={listingJsonLd(project, lands, project.landsSlug ?? project.housesSlug)} />
       <ProjectPageHeader project={project} kind="lands" />
       <UnitPricing
         title={`${project.name} — Demarcated Land Plots`}

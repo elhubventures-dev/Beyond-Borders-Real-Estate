@@ -1,18 +1,11 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
 import { EnquiryForm } from "@/components/sections/EnquiryForm";
-import { getSeo } from "@/content/seo";
 import { site } from "@/content/site";
-import { absoluteUrl } from "@/lib/utils";
 
 const PATH = "/enquiry/";
-const seo = getSeo(PATH);
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl(PATH) },
-};
+export const metadata = pageMetadata(PATH);
 
 export default function EnquiryPage() {
   return (

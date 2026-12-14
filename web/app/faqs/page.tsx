@@ -1,21 +1,24 @@
-import type { Metadata } from "next";
-import { faqs } from "@/content/pages";
+import { pageMetadata } from "@/lib/metadata";
+import { faqs, pageAnswers } from "@/content/pages";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero, CTABand } from "@/components/sections/ProjectParts";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
+import { faqJsonLd } from "@/lib/schema";
 
-const seo = getSeo("/faqs/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/faqs/") },
-};
+export const metadata = pageMetadata("/faqs/");
 
 export default function FaqsPage() {
   return (
     <>
-      <PageHero title="FAQs" subtitle="Practical answers about buying with Beyond Borders." />
+      <JsonLd data={faqJsonLd(faqs.flatMap((group) => group.items))} />
+      <PageHero
+        title={pageAnswers.faqs.title}
+        subtitle={pageAnswers.faqs.answer}
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: pageAnswers.faqs.title, path: "/faqs/" },
+        ]}
+      />
       <section className="mx-auto max-w-3xl px-4 py-12">
         {faqs.map((group) => (
           <div key={group.category} className="mb-12">

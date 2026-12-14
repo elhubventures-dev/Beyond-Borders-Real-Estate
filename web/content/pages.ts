@@ -16,8 +16,10 @@ export const leadershipAnnouncement = {
 };
 
 export const aboutPage = {
-  title: "Our Company",
+  title: "About Beyond Borders Real Estate",
   headline: "Who we are",
+  answer:
+    "Beyond Borders Real Estate Ltd develops smart homes, Buy and Build packages, and titled land in Abuja and Port Harcourt. The portfolio covers Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, and Jahi, plus Igurita, Isiokpo, and Omagwa. Mr. Patrick Sile is Managing Director from 1 September 2026.",
   body: [
     "At Beyond Borders, we take you further in the area of building construction, real estate, roads, bridges and turnkey projects. From smart homes to solar cities, we are your trusted name with home-grown engineers taking on world-class buildings and engineering infrastructure to change the African construction landscape.",
     "Our portfolio spans 8 million+ sq ft across master-planned communities in Abuja and Port Harcourt — from Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, and Jahi in the FCT to Igurita, Isiokpo, and Omagwa in Rivers. Completed delivery includes twenty 4-bedroom terraces at Dakwa, with ongoing estates and land banking across both cities.",
@@ -187,10 +189,48 @@ export const faqs = [
   },
 ];
 
+export const pageAnswers = {
+  estates: {
+    title: "Estates in Abuja and Port Harcourt",
+    answer:
+      "Beyond Borders estates offer smart homes, Buy and Build plots, and titled land in Abuja — Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, and Jahi — and in Port Harcourt at Igurita, Isiokpo, and Omagwa. Open an estate page for the published prices, sizes, and inspection booking.",
+  },
+  houses: {
+    title: "Smart homes for sale in Abuja",
+    answer:
+      "These pages list finished smart homes and duplex packages Beyond Borders publishes in Abuja, including White City, Royal City, Aspen, KingsCity Davos, Halaand Estate, and The White Court. Each estate page shows the unit types and the prices published for that project. Port Harcourt pages on this site are mainly land.",
+  },
+  lands: {
+    title: "Land for sale in Abuja and Port Harcourt",
+    answer:
+      "Beyond Borders sells Buy and Build plots, often 250 to 750 square metres, plus one-hectare land banking in Abuja and investment plots in Port Harcourt. The price on each estate page is the figure published for that project. Selected estates waive application and documentation fees under a Christmas promo. Terms apply.",
+  },
+  faqs: {
+    title: "Buyer questions on homes and land",
+    answer:
+      "These answers cover where Beyond Borders builds, whether you can buy a house or a plot, how fees and payment plans work, and how to book an inspection. The offices are in Jahi, Abuja and GRA Phase 2, Port Harcourt. Confirm a live promo price on the estate page or during an inspection.",
+  },
+  contact: {
+    title: "Contact our Abuja and Port Harcourt offices",
+    answer:
+      "The Abuja office is Plot 84, Victor B.K Crescent, off Garba Idris Street, Jahi. The Port Harcourt office is First Floor, Vine Yard Plaza, 88 Woji Road, GRA Phase 2. Call +234 907 171 1222 in Abuja or +234 902 849 7393 in Port Harcourt, or email info@beyondborders.ng.",
+  },
+  blog: {
+    title: "Construction notes and current offers",
+    answer:
+      "Notes from Beyond Borders on construction and current offers, including Christmas prices published for White City Beverly. Posts from 2017 and 2018 keep their original addresses. For a live price, use the estate page or book an inspection in Abuja or Port Harcourt.",
+  },
+  services: {
+    title: "Design and construction services",
+    answer:
+      "Beyond Borders provides architectural design, general construction, interior design, flooring and roofing, and interior and exterior painting for homes and estates in Abuja. Plot prices, house packages, and inspections stay on the houses and lands pages. Call the Jahi office to arrange a visit.",
+  },
+} as const;
+
 export const homeHero = {
   badge: "Abuja & Port Harcourt Communities",
-  headline: ["Smart And Luxury Homes", "Designed For Your", "Lifestyle"] as const,
-  body: "Smart homes, Buy & Build packages, and titled land in Abuja and Port Harcourt.",
+  headline: ["Smart homes and land", "in Abuja and", "Port Harcourt"] as const,
+  body: "Beyond Borders Real Estate Ltd sells smart homes, Buy & Build packages, and titled land in Abuja and Port Harcourt. Estates include White City, Royal City, Aspen, KingsCity, and The White Court, with offices in Jahi, Abuja and GRA Phase 2, Port Harcourt. Schedule an inspection to confirm current prices and availability.",
   ctaLabel: "Schedule an Inspection",
   ctaHref: "/schedule-an-inspection/",
   tourLabel: "Watch a Tour",

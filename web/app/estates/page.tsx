@@ -1,5 +1,6 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
+import { pageAnswers } from "@/content/pages";
 import { estateHubListings } from "@/content/projects";
 import { PageHero, CTABand } from "@/components/sections/ProjectParts";
 import { ProjectGrid } from "@/components/sections/ProjectGrid";
@@ -8,23 +9,20 @@ import { EstateComparison } from "@/components/sections/EstateComparison";
 import { EstateFinder } from "@/components/sections/EstateFinder";
 import { VideoBand } from "@/components/sections/VideoBand";
 import { estateFilmGroups } from "@/content/site";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
 
-const seo = getSeo("/estates/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/estates/") },
-};
+export const metadata = pageMetadata("/estates/");
 
 export default function EstatesPage() {
   return (
     <>
       <PageHero
-        title="Estates"
-        subtitle="Smart homes, Buy & Build packages, and titled land across Idu, Kuje, Katampe, and Ketti in Abuja — plus Igurita, Isiokpo, and Omagwa in Port Harcourt."
+        title={pageAnswers.estates.title}
+        subtitle={pageAnswers.estates.answer}
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: pageAnswers.estates.title, path: "/estates/" },
+        ]}
       />
       <EstateFinder />
       <PromoBanner />

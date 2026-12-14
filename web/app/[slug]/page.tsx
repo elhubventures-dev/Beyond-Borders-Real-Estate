@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { blogPosts, getPost } from "@/content/blog";
 import { BlogArticle } from "@/components/blog/BlogArticle";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { CTABand } from "@/components/sections/ProjectParts";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
+import { pageMetadata } from "@/lib/metadata";
+import { blogPostingJsonLd } from "@/lib/schema";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -14,15 +14,10 @@ export function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }));
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   if (!allowed.has(slug)) return {};
-  const seo = getSeo(`/${slug}/`);
-  return {
-    title: seo.title,
-    description: seo.description,
-    alternates: { canonical: absoluteUrl(`/${slug}/`) },
-  };
+  return pageMetadata(`/${slug}/`);
 }
 
 export default async function RootBlogPostPage({ params }: Props) {
@@ -32,6 +27,7 @@ export default async function RootBlogPostPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={blogPostingJsonLd(post)} />
       <BlogArticle post={post} posts={blogPosts} />
       <CTABand />
     </>

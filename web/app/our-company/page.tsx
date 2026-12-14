@@ -1,16 +1,16 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
+import Link from "next/link";
 import { aboutGallery, aboutPage } from "@/content/pages";
 import { site } from "@/content/site";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { LeadershipAnnouncement } from "@/components/sections/LeadershipAnnouncement";
+import { aboutPageJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 import { CTABand } from "@/components/sections/ProjectParts";
 import { VideoBand } from "@/components/sections/VideoBand";
 import { BrandGallery } from "@/components/sections/BrandGallery";
 import { DownloadGate } from "@/components/ui/DownloadGate";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
 
-const seo = getSeo("/our-company/");
 
 const publishedGallery = aboutGallery.filter(
   (item) =>
@@ -19,11 +19,7 @@ const publishedGallery = aboutGallery.filter(
     !item.src.endsWith("/site-machinery.jpeg"),
 );
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/our-company/") },
-};
+export const metadata = pageMetadata("/our-company/");
 
 const facts = [
   { value: "18+", label: "Active offerings" },
@@ -40,6 +36,20 @@ export default function OurCompanyPage() {
       <section className="border-b border-bb-border bg-gradient-to-b from-bb-cream via-white to-bb-cream">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-20 pt-14 md:pb-24 md:pt-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
           <div>
+            <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-2 text-xs font-medium text-slate-500">
+              <Link href="/" className="hover:text-bb-bronze-dark">
+                Home
+              </Link>
+              <span aria-hidden>/</span>
+              <span className="font-semibold text-bb-obsidian">About</span>
+            </nav>
+            <JsonLd
+              data={breadcrumbJsonLd([
+                { name: "Home", path: "/" },
+                { name: aboutPage.title, path: "/our-company/" },
+              ])}
+            />
+            <JsonLd data={aboutPageJsonLd()} />
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-bb-bronze-dark">
               {site.legalName}
             </p>
@@ -47,7 +57,8 @@ export default function OurCompanyPage() {
               {aboutPage.title}
             </h1>
             <p className="mt-4 font-display text-2xl text-bb-bronze-dark sm:text-3xl">{aboutPage.headline}</p>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">{lead}</p>
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">{aboutPage.answer}</p>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">{lead}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <DownloadGate
                 href={site.downloads.companyProfile}

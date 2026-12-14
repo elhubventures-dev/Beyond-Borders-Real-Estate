@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { projects } from "./projects";
+import { projects, type Project } from "./projects";
 import { blogPosts } from "./blog";
 import { services } from "./pages";
 
@@ -10,9 +10,64 @@ export type SeoEntry = {
   image?: string;
 };
 
+/** Revision for sitemap lastmod on pages that are not dated blog posts. */
+export const contentRevision = "2026-12-14";
+
+function withBrand(topic: string) {
+  return `${topic} | ${site.name}`;
+}
+
+function fitDescription(text: string, pad = true) {
+  let clean = text.replace(/\s+/g, " ").trim();
+  if (pad && clean.length < 140) {
+    const extra = " Confirm current terms when you schedule an inspection.";
+    if ((clean + extra).length <= 160) clean += extra;
+  }
+  if (clean.length <= 160) return clean;
+  const slice = clean.slice(0, 157);
+  const space = slice.lastIndexOf(" ");
+  return `${(space > 110 ? slice.slice(0, space) : slice).trim()}...`;
+}
+
+function placeLine(project: Project) {
+  const city = project.region === "port-harcourt" ? "Port Harcourt" : "Abuja";
+  const loc = project.locationBadge.toLowerCase();
+  const hasCity = loc.includes(city.toLowerCase()) || loc.includes("abuja") || loc.includes("port harcourt");
+  const where = hasCity ? project.locationBadge : `${project.locationBadge}, ${city}`;
+  return project.distanceBadge ? `${where} (${project.distanceBadge})` : where;
+}
+
+function priceSentence(label: string | undefined, noun: "Homes" | "Plots") {
+  if (!label || /sold out/i.test(label)) return "This offering is sold out.";
+  if (/contact|ongoing|request/i.test(label)) return "Ask us for current availability.";
+  return `${noun} from ${label}.`;
+}
+
+function houseTopic(project: Project) {
+  if (project.id === "cec-ph") return "Convention Grounds, Port Harcourt";
+  if (project.id === "hectare-abuja") return "Hectare Land for Sale in Abuja";
+  if (project.houses.length === 0) return `${project.name} Plots`;
+  return `${project.name} Homes`;
+}
+
+function houseDescription(project: Project) {
+  return fitDescription(
+    `${project.name} in ${placeLine(project)}: ${project.houseTypes}. ${priceSentence(project.startingHouse, project.houses.length === 0 ? "Plots" : "Homes")} Book an inspection with Beyond Borders.`,
+  );
+}
+
+function landDescription(project: Project) {
+  const sizes = project.landSizes ? `${project.landSizes}. ` : "";
+  return fitDescription(
+    `${project.name} land in ${placeLine(project)}. ${sizes}${priceSentence(project.startingLand ?? project.startingHouse, "Plots")} Beyond Borders publishes the price on this page.`,
+  );
+}
+
 export const defaultSeo: SeoEntry = {
-  title: `${site.name} | Smart Homes in Abuja & Port Harcourt`,
-  description: site.description,
+  title: withBrand("Smart Homes in Abuja & Port Harcourt"),
+  description: fitDescription(
+    "Beyond Borders sells smart homes, Buy & Build plots, and titled land in Abuja and Port Harcourt. See estate prices or book an inspection at the Jahi or GRA Phase 2 office.",
+  ),
   path: "/",
   image: site.ogImage,
 };
@@ -20,79 +75,117 @@ export const defaultSeo: SeoEntry = {
 export const seoByPath: Record<string, SeoEntry> = {
   "/": defaultSeo,
   "/our-company/": {
-    title: `Our Company | ${site.name}`,
-    description:
-      "Beyond Borders delivers smart homes, Buy & Build packages, and titled land across Abuja and Port Harcourt.",
+    title: withBrand("About Beyond Borders Real Estate"),
+    description: fitDescription(
+      "Beyond Borders Real Estate Ltd develops smart homes, Buy & Build packages, and titled land in Abuja and Port Harcourt. Mr. Patrick Sile is Managing Director from 1 September 2026.",
+    ),
     path: "/our-company/",
   },
   "/estates/": {
-    title: `Estates | ${site.name}`,
-    description: "Explore Beyond Borders communities across Abuja corridors and Port Harcourt.",
+    title: withBrand("Estates in Abuja and Port Harcourt"),
+    description: fitDescription(
+      "Browse Beyond Borders estates in Abuja (Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, Jahi) and Port Harcourt (Igurita, Isiokpo, Omagwa), with homes, plots, and hectare land.",
+    ),
     path: "/estates/",
   },
   "/houses/": {
-    title: `Houses | ${site.name}`,
-    description: "Browse smart homes and buy & build packages across White City, Royal City, Aspen, KingsCity, and White Court.",
+    title: withBrand("Smart Homes for Sale in Abuja"),
+    description: fitDescription(
+      "Smart homes and duplex packages from Beyond Borders in Abuja, including White City, Royal City, Aspen, KingsCity Davos, Halaand Estate, and The White Court. Prices are on each estate page.",
+    ),
     path: "/houses/",
   },
   "/lands/": {
-    title: `Lands | ${site.name}`,
-    description: "Land plots and investment opportunities with Beyond Borders in Abuja and Port Harcourt.",
+    title: withBrand("Titled Land in Abuja and Port Harcourt"),
+    description: fitDescription(
+      "Buy & Build plots, typically 250–750 SQM, plus hectare land banking in Abuja and investment plots in Port Harcourt. Selected estates have a Christmas promo. Terms apply.",
+    ),
     path: "/lands/",
   },
   "/schedule-an-inspection/": {
-    title: `Schedule an Inspection | ${site.name}`,
-    description: "Book a site inspection at any Beyond Borders project in Abuja or Port Harcourt.",
+    title: withBrand("Book a Site Inspection in Abuja"),
+    description: fitDescription(
+      "Book a site inspection at a Beyond Borders project in Abuja or Port Harcourt. Choose the estate, a date, and a time, or call the Jahi and Port Harcourt offices.",
+    ),
     path: "/schedule-an-inspection/",
   },
   "/contact-us/": {
-    title: `Contact Us | ${site.name}`,
-    description: "Visit our Jahi office or reach us by phone, WhatsApp or email.",
+    title: withBrand("Contact Abuja and PH Offices"),
+    description: fitDescription(
+      "Abuja office: Plot 84, Victor B.K Crescent, Jahi. Port Harcourt: First Floor, Vine Yard Plaza, 88 Woji Road, GRA Phase 2. Call +234 907 171 1222 or email info@beyondborders.ng.",
+    ),
     path: "/contact-us/",
   },
   "/enquiry/": {
-    title: "Real Estate Enquiry",
-    description:
-      "Tell Beyond Borders what you want to buy, your budget, and your purpose. We will follow up with suitable property options.",
+    title: withBrand("Property Enquiry: Homes and Land"),
+    description: fitDescription(
+      "Tell Beyond Borders what you want to buy, your budget, and your purpose. A consultant follows up with property options in Abuja or Port Harcourt.",
+    ),
     path: "/enquiry/",
   },
   "/faqs/": {
-    title: `FAQs | ${site.name}`,
-    description: "Answers about buying homes and land with Beyond Borders.",
+    title: withBrand("Buyer FAQs for Homes and Land"),
+    description: fitDescription(
+      "Answers on where Beyond Borders builds, buying a house or plot, fees, payment plans, and how to book an inspection in Jahi, Abuja or GRA Phase 2, Port Harcourt.",
+    ),
     path: "/faqs/",
   },
   "/blog/": {
-    title: `Blog | ${site.name}`,
-    description: "Construction and real estate insights from Beyond Borders.",
+    title: withBrand("Construction Notes and Offers"),
+    description: fitDescription(
+      "Construction notes and current offers from Beyond Borders, including published Christmas prices at White City Beverly. Live estate prices stay on the project pages.",
+    ),
     path: "/blog/",
   },
   "/our-projects/": {
-    title: `Our Projects & Services | ${site.name}`,
-    description: "Architectural design, construction and finishing services.",
+    title: withBrand("Design and Construction Services"),
+    description: fitDescription(
+      "Architectural design, general construction, interior design, flooring and roofing, and painting from Beyond Borders, alongside smart homes and land in Abuja and Port Harcourt.",
+    ),
     path: "/our-projects/",
+  },
+  "/privacy/": {
+    title: withBrand("Privacy Notice for This Website"),
+    description: fitDescription(
+      "How Beyond Borders Real Estate Ltd handles names, emails, and phone numbers submitted through the enquiry, inspection, contact, and brochure forms on this website.",
+    ),
+    path: "/privacy/",
   },
 };
 
-for (const p of projects) {
-  seoByPath[p.housesSlug] = {
-    title: `${p.name} Houses | ${site.name}`,
-    description: `House packages and features at ${p.name}. Schedule an inspection with Beyond Borders.`,
-    path: p.housesSlug,
-  };
-  if (p.landsSlug) {
-    seoByPath[p.landsSlug] = {
-      title: `${p.name} Lands | ${site.name}`,
-      description: `Land plots available at ${p.name}. Prices and sizes from Beyond Borders.`,
-      path: p.landsSlug,
+for (const project of projects) {
+  const samePath = project.landsSlug === project.housesSlug;
+  if (!samePath) {
+    seoByPath[project.housesSlug] = {
+      title: withBrand(houseTopic(project)),
+      description: houseDescription(project),
+      path: project.housesSlug,
+      image: project.cardImage,
+    };
+  }
+  if (project.landsSlug) {
+    seoByPath[project.landsSlug] = {
+      title: withBrand(samePath ? houseTopic(project) : `${project.name} Land`),
+      description: samePath && project.houses.length === 0 ? houseDescription(project) : landDescription(project),
+      path: project.landsSlug,
+      image: project.cardImage,
     };
   }
 }
 
-for (const s of services) {
-  const path = `/our-projects/${s.slug}/`;
+const serviceTopics: Record<string, string> = {
+  "architectural-design": "Architectural Design for Abuja Homes",
+  "general-construction": "General Construction for Abuja Homes",
+  "interior-design": "Interior Design for Abuja Homes",
+  "flooring-roofing": "Flooring and Roofing for Abuja Homes",
+  "int-ext-painting": "Interior and Exterior Painting, Abuja",
+};
+
+for (const service of services) {
+  const path = `/our-projects/${service.slug}/`;
   seoByPath[path] = {
-    title: `${s.title} | ${site.name}`,
-    description: s.summary,
+    title: withBrand(serviceTopics[service.slug] ?? service.title),
+    description: fitDescription(service.summary, false),
     path,
   };
 }
@@ -100,9 +193,10 @@ for (const s of services) {
 for (const post of blogPosts) {
   const path = `/${post.slug}/`;
   seoByPath[path] = {
-    title: `${post.title} | ${site.name}`,
-    description: post.excerpt,
+    title: withBrand(post.title),
+    description: fitDescription(post.excerpt, false),
     path,
+    image: post.image,
   };
 }
 
@@ -111,20 +205,4 @@ export function getSeo(path: string): SeoEntry {
   return seoByPath[normalized] ?? seoByPath[path] ?? defaultSeo;
 }
 
-export const sitemapPaths = [
-  "/",
-  "/our-company/",
-  "/estates/",
-  "/houses/",
-  "/lands/",
-  "/schedule-an-inspection/",
-  "/contact-us/",
-  "/enquiry/",
-  "/faqs/",
-  "/blog/",
-  "/our-projects/",
-  ...projects.map((p) => p.housesSlug),
-  ...projects.filter((p) => p.landsSlug).map((p) => p.landsSlug!),
-  ...services.map((s) => `/our-projects/${s.slug}/`),
-  ...blogPosts.map((p) => `/${p.slug}/`),
-];
+export const sitemapPaths = Object.keys(seoByPath);

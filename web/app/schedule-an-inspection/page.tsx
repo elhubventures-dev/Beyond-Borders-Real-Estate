@@ -1,17 +1,10 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { PageHero } from "@/components/sections/ProjectParts";
 import { InspectionForm } from "@/components/sections/InspectionForm";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
 import { site } from "@/content/site";
 
-const seo = getSeo("/schedule-an-inspection/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/schedule-an-inspection/") },
-};
+export const metadata = pageMetadata("/schedule-an-inspection/");
 
 export default function ScheduleInspectionPage() {
   return (

@@ -1,25 +1,26 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
 import Link from "next/link";
+import { pageAnswers } from "@/content/pages";
 import { landHubListings, projects, type Project } from "@/content/projects";
 import { PageHero, CTABand } from "@/components/sections/ProjectParts";
 import { HoverPopImage } from "@/components/ui/HoverPopImage";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
 
-const seo = getSeo("/lands/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/lands/") },
-};
+export const metadata = pageMetadata("/lands/");
 
 export default function LandsPage() {
   const withLands = projects.filter((p) => p.landsSlug);
   return (
     <>
-      <PageHero title="Lands" subtitle="Plots sized for homes and long-term investment." />
+      <PageHero
+        title={pageAnswers.lands.title}
+        subtitle={pageAnswers.lands.answer}
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: pageAnswers.lands.title, path: "/lands/" },
+        ]}
+      />
       <section className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-8 sm:grid-cols-2">
           {landHubListings.map((item) => (

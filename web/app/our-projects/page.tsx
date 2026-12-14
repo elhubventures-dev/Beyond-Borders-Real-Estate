@@ -1,24 +1,21 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
-import { services } from "@/content/pages";
+import { pageAnswers, services } from "@/content/pages";
 import { PageHero, CTABand } from "@/components/sections/ProjectParts";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
 
-const seo = getSeo("/our-projects/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/our-projects/") },
-};
+export const metadata = pageMetadata("/our-projects/");
 
 export default function OurProjectsPage() {
   return (
     <>
       <PageHero
-        title="Services"
-        subtitle="Design, construction and finishing support alongside our estates."
+        title={pageAnswers.services.title}
+        subtitle={pageAnswers.services.answer}
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: pageAnswers.services.title, path: "/our-projects/" },
+        ]}
       />
       <section className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-6 md:grid-cols-2">

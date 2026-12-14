@@ -1,12 +1,14 @@
 import type { MetadataRoute } from "next";
-import { sitemapPaths } from "@/content/seo";
+import { blogPosts } from "@/content/blog";
+import { contentRevision, sitemapPaths } from "@/content/seo";
 import { absoluteUrl } from "@/lib/utils";
 
+const blogDates = new Map(blogPosts.map((post) => [`/${post.slug}/`, post.date]));
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   return sitemapPaths.map((path) => ({
     url: absoluteUrl(path),
-    lastModified: now,
+    lastModified: blogDates.get(path) ?? contentRevision,
     changeFrequency: path === "/" ? "weekly" : "monthly",
     priority: path === "/" ? 1 : 0.7,
   }));

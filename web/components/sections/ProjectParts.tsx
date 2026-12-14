@@ -2,8 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Project, Unit } from "@/content/projects";
 import { site } from "@/content/site";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { UnitShowcase } from "@/components/sections/UnitShowcase";
 import { DownloadGate } from "@/components/ui/DownloadGate";
+import { breadcrumbJsonLd, faqJsonLd } from "@/lib/schema";
 
 export function UnitPricing({
   title,
@@ -185,7 +187,7 @@ export function ProjectPageHeader({ project, kind }: { project: Project; kind: "
     <div className="border-b border-bb-border bg-gradient-to-b from-white via-bb-stone to-bb-cream">
       <div className="mx-auto max-w-7xl px-6 py-12 md:py-16">
         {/* Breadcrumb Navigation */}
-        <nav className="flex items-center gap-2 text-xs font-medium text-slate-500">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-medium text-slate-500">
           <Link href="/" className="hover:text-bb-bronze-dark">
             Home
           </Link>
@@ -196,6 +198,19 @@ export function ProjectPageHeader({ project, kind }: { project: Project; kind: "
           <span>/</span>
           <span className="text-bb-obsidian font-semibold">{project.name}</span>
         </nav>
+        <JsonLd
+          data={breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            {
+              name: kind === "houses" ? "Residential Estates" : "Land Holdings",
+              path: kind === "houses" ? "/houses/" : "/lands/",
+            },
+            {
+              name: project.name,
+              path: kind === "houses" ? project.housesSlug : (project.landsSlug ?? project.housesSlug),
+            },
+          ])}
+        />
 
         {/* Title & Headline */}
         <div className="mt-4 flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -431,6 +446,7 @@ export function EstateFaqs({ project }: { project: Project }) {
   if (!project.faqs?.length) return null;
   return (
     <section className="bg-bb-cream border-y border-bb-border py-14 md:py-16">
+      <JsonLd data={faqJsonLd(project.faqs)} />
       <div className="mx-auto max-w-7xl px-6">
         <div className="max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-bb-bronze-dark">
@@ -460,14 +476,33 @@ export function PageHero({
   title,
   subtitle,
   category = "Beyond Borders Real Estate",
+  crumbs,
 }: {
   title: string;
   subtitle?: string;
   category?: string;
+  crumbs?: { name: string; path: string }[];
 }) {
   return (
     <div className="border-b border-bb-border bg-gradient-to-b from-bb-cream via-white to-bb-cream">
       <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
+        {crumbs && crumbs.length > 0 && (
+          <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500">
+            {crumbs.map((crumb, index) => (
+              <span key={crumb.path} className="inline-flex items-center gap-2">
+                {index > 0 && <span aria-hidden>/</span>}
+                {index < crumbs.length - 1 ? (
+                  <Link href={crumb.path} className="hover:text-bb-bronze-dark">
+                    {crumb.name}
+                  </Link>
+                ) : (
+                  <span className="font-semibold text-bb-obsidian">{crumb.name}</span>
+                )}
+              </span>
+            ))}
+          </nav>
+        )}
+        {crumbs && crumbs.length > 0 && <JsonLd data={breadcrumbJsonLd(crumbs)} />}
         <span className="text-xs font-bold uppercase tracking-[0.2em] text-bb-bronze-dark">
           {category}
         </span>
@@ -475,7 +510,7 @@ export function PageHero({
           {title}
         </h1>
         {subtitle && (
-          <p className="mt-4 max-w-2xl text-base sm:text-lg text-slate-600 leading-relaxed">
+          <p className="mt-4 max-w-3xl text-base sm:text-lg text-slate-600 leading-relaxed">
             {subtitle}
           </p>
         )}

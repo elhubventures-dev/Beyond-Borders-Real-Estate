@@ -1,30 +1,31 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { blogPosts } from "@/content/blog";
+import { pageAnswers } from "@/content/pages";
 import { PageHero } from "@/components/sections/ProjectParts";
-import { getSeo } from "@/content/seo";
-import { absoluteUrl } from "@/lib/utils";
 
-const seo = getSeo("/blog/");
 
-export const metadata: Metadata = {
-  title: seo.title,
-  description: seo.description,
-  alternates: { canonical: absoluteUrl("/blog/") },
-};
+export const metadata = pageMetadata("/blog/");
 
 export default function BlogIndexPage() {
   return (
     <>
-      <PageHero title="Blog" subtitle="Notes on construction, delivery and buying smarter." />
+      <PageHero
+        title={pageAnswers.blog.title}
+        subtitle={pageAnswers.blog.answer}
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: pageAnswers.blog.title, path: "/blog/" },
+        ]}
+      />
       <section className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {blogPosts.map((post) => (
             <article key={post.slug} className="border border-bb-ink/10 bg-bb-white">
               {post.image && (
                 <Link href={`/${post.slug}/`} className="relative block aspect-[16/10] overflow-hidden">
-                  <Image src={post.image} alt="" fill className="object-cover" sizes="(max-width:768px) 100vw, 33vw" />
+                  <Image src={post.image} alt={post.title} fill className="object-cover" sizes="(max-width:768px) 100vw, 33vw" />
                 </Link>
               )}
               <div className="p-5">

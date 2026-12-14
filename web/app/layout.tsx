@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
 import { SiteChrome } from "@/components/layout/SiteChrome";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/content/site";
-import { absoluteUrl } from "@/lib/utils";
+import { siteGraph } from "@/lib/schema";
 import "./globals.css";
 
 const display = Source_Serif_4({
@@ -22,7 +23,7 @@ const sans = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? site.url),
   title: {
-    default: `${site.name} | Smart & Luxury Homes in Abuja`,
+    default: `Smart Homes in Abuja & Port Harcourt | ${site.name}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     siteName: site.name,
     url: site.url,
-    title: `${site.name} | Smart & Luxury Homes in Abuja`,
+    title: `Smart Homes in Abuja & Port Harcourt | ${site.name}`,
     description: site.description,
     images: [
       {
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${site.name} | Smart & Luxury Homes in Abuja`,
+    title: `Smart Homes in Abuja & Port Harcourt | ${site.name}`,
     description: site.description,
     images: [site.ogImage],
   },
@@ -61,35 +62,13 @@ export const metadata: Metadata = {
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
-  alternates: {
-    canonical: absoluteUrl("/"),
-  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const orgJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    name: site.legalName,
-    url: site.url,
-    email: site.email,
-    telephone: site.phone,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: `${site.address.line1}, ${site.address.line2}`,
-      addressLocality: "Abuja",
-      addressCountry: "NG",
-    },
-    sameAs: [site.social.facebook, site.social.instagram],
-  };
-
   return (
     <html lang="en">
       <body className={`${display.variable} ${sans.variable} antialiased`}>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
-        />
+        <JsonLd data={siteGraph()} />
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
