@@ -206,7 +206,7 @@ export const pageAnswers = {
       "Beyond Borders sells Buy and Build plots, often 250 to 750 square metres, plus one-hectare land banking in Abuja and investment plots in Port Harcourt. The price on each estate page is the figure published for that project. Selected estates waive application and documentation fees under a Christmas promo. Terms apply.",
   },
   faqs: {
-    title: "Buyer questions on homes and land",
+    title: "Buyers’ Questions on Homes and Land",
     answer:
       "These answers cover where Beyond Borders builds, whether you can buy a house or a plot, how fees and payment plans work, and how to book an inspection. The offices are in Jahi, Abuja and GRA Phase 2, Port Harcourt. Confirm a live promo price on the estate page or during an inspection.",
   },
