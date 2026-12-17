@@ -13,7 +13,8 @@ export const metadata = pageMetadata("/");
 export default function HomePage() {
   return (
     <>
-      <Hero afterHeading={<QuickAnswer path="/" />} />
+      <Hero />
+      <QuickAnswer path="/" wide />
       <LeadershipAnnouncement compact />
       <ProjectGrid
         title="Selected communities"

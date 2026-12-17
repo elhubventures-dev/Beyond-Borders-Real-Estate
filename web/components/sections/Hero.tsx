@@ -3,12 +3,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { useCallback, useRef, useState, type ReactNode } from "react";
+import { useCallback, useRef, useState } from "react";
 import { homeHero } from "@/content/pages";
 import { TourDialog } from "@/components/sections/TourDialog";
 import { linkifyText } from "@/lib/linkify";
 
-export function Hero({ afterHeading }: { afterHeading?: ReactNode }) {
+export function Hero() {
   const reduceMotion = useReducedMotion();
   const allowMotion = reduceMotion === false;
   const [tourOpen, setTourOpen] = useState(false);
@@ -44,7 +44,6 @@ export function Hero({ afterHeading }: { afterHeading?: ReactNode }) {
             <span className="mt-1 block lg:whitespace-nowrap">{homeHero.headline[1]}</span>
             <span className="mt-1 block whitespace-nowrap text-bb-bronze">{homeHero.headline[2]}</span>
           </h1>
-          {afterHeading}
 
           <p className="mt-6 max-w-md text-base leading-relaxed text-slate-500 sm:text-[17px]">
             {linkifyText(homeHero.body, "/")}
