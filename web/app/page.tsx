@@ -1,4 +1,5 @@
 import { pageMetadata } from "@/lib/metadata";
+import { QuickAnswer } from "@/components/seo/QuickAnswer";
 import { FilmInvite } from "@/components/sections/FilmInvite";
 import { Hero } from "@/components/sections/Hero";
 import { LeadershipAnnouncement } from "@/components/sections/LeadershipAnnouncement";
@@ -12,7 +13,7 @@ export const metadata = pageMetadata("/");
 export default function HomePage() {
   return (
     <>
-      <Hero />
+      <Hero afterHeading={<QuickAnswer path="/" />} />
       <LeadershipAnnouncement compact />
       <ProjectGrid
         title="Selected communities"

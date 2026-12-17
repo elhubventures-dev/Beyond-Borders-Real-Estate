@@ -2,6 +2,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { faqs, pageAnswers } from "@/content/pages";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero, CTABand } from "@/components/sections/ProjectParts";
+import { prependQuickAnswer } from "@/lib/quickAnswers";
 import { faqJsonLd } from "@/lib/schema";
 
 
@@ -10,10 +11,11 @@ export const metadata = pageMetadata("/faqs/");
 export default function FaqsPage() {
   return (
     <>
-      <JsonLd data={faqJsonLd(faqs.flatMap((group) => group.items))} />
+      <JsonLd data={faqJsonLd(prependQuickAnswer("/faqs/", faqs.flatMap((group) => group.items)))} />
       <PageHero
         title={pageAnswers.faqs.title}
         subtitle={pageAnswers.faqs.answer}
+        emitSchema={false}
         crumbs={[
           { name: "Home", path: "/" },
           { name: pageAnswers.faqs.title, path: "/faqs/" },

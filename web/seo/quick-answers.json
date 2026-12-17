@@ -1,0 +1,860 @@
+{
+  "sourceHash": "af3c4e51340f849302e1bbf5ece2d981c842b475c48cf059aca63ba052ec6ad7",
+  "updatedAt": "2026-12-16",
+  "pages": {
+    "/": {
+      "url": "/",
+      "templateType": "home",
+      "question": "What does Beyond Borders sell in Abuja and Port Harcourt?",
+      "before": "Beyond Borders Real Estate Ltd sells smart homes, Buy and Build packages, and titled land in Abuja and Port Harcourt. The estates include White City, Royal City, Aspen, KingsCity, and Beyond Towers in Jabi. Offices are in Jahi and GRA Phase 2. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/estates/",
+        "anchor": "estates in Abuja and Port Harcourt"
+      },
+      "answerPlain": "Beyond Borders Real Estate Ltd sells smart homes, Buy and Build packages, and titled land in Abuja and Port Harcourt. The estates include White City, Royal City, Aspen, KingsCity, and Beyond Towers in Jabi. Offices are in Jahi and GRA Phase 2. The linked page covers estates in Abuja and Port Harcourt.",
+      "source": "on-page content",
+      "wordCount": 52
+    },
+    "/houses/": {
+      "url": "/houses/",
+      "templateType": "hub",
+      "question": "Which smart homes does Beyond Borders list for sale in Abuja?",
+      "before": "The houses index lists Beyond Borders smart homes and duplex packages in Abuja, including White City, Royal City, Aspen, KingsCity Davos, Halaand Estate, The White Court, and Beyond Towers in Jabi. Each estate page shows the published unit types and prices. Port Harcourt pages on this site are mainly land. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands/",
+        "anchor": "titled land"
+      },
+      "answerPlain": "The houses index lists Beyond Borders smart homes and duplex packages in Abuja, including White City, Royal City, Aspen, KingsCity Davos, Halaand Estate, The White Court, and Beyond Towers in Jabi. Each estate page shows the published unit types and prices. Port Harcourt pages on this site are mainly land. The linked page covers titled land.",
+      "source": "on-page content",
+      "wordCount": 56
+    },
+    "/lands/": {
+      "url": "/lands/",
+      "templateType": "hub",
+      "question": "What titled land does Beyond Borders offer in Abuja and Port Harcourt?",
+      "before": "Beyond Borders sells Buy and Build plots, often 250 to 750 square metres, plus one-hectare land in Abuja and investment plots in Port Harcourt. The price on each estate page is the figure published for that project. Selected estates mention a Christmas promo, and the terms are on those pages. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "Beyond Borders sells Buy and Build plots, often 250 to 750 square metres, plus one-hectare land in Abuja and investment plots in Port Harcourt. The price on each estate page is the figure published for that project. Selected estates mention a Christmas promo, and the terms are on those pages. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 60
+    },
+    "/estates/": {
+      "url": "/estates/",
+      "templateType": "hub",
+      "question": "Where are the Beyond Borders estates in Abuja and Port Harcourt?",
+      "before": "Beyond Borders estates offer smart homes, Buy and Build plots, and titled land in Abuja, including Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, Jahi, and Beyond Towers in Jabi. Port Harcourt locations named on the site are Igurita, Isiokpo, and Omagwa. Open an estate page for the prices published there. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "Beyond Borders estates offer smart homes, Buy and Build plots, and titled land in Abuja, including Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, Jahi, and Beyond Towers in Jabi. Port Harcourt locations named on the site are Igurita, Isiokpo, and Omagwa. Open an estate page for the prices published there. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 59
+    },
+    "/our-company/": {
+      "url": "/our-company/",
+      "templateType": "company",
+      "question": "Who is Beyond Borders Real Estate and what does the company develop?",
+      "before": "Beyond Borders Real Estate Ltd develops smart homes, Buy and Build packages, and titled land in Abuja and Port Harcourt. Mr. Patrick Sile is Managing Director from 1 September 2026. The about page also states a portfolio across Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, Jahi, Igurita, Isiokpo, and Omagwa. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/estates/",
+        "anchor": "estates in Abuja and Port Harcourt"
+      },
+      "answerPlain": "Beyond Borders Real Estate Ltd develops smart homes, Buy and Build packages, and titled land in Abuja and Port Harcourt. Mr. Patrick Sile is Managing Director from 1 September 2026. The about page also states a portfolio across Idu, Kuje, Katampe, Ketti, Lifecamp, Guzape, Jahi, Igurita, Isiokpo, and Omagwa. The linked page covers estates in Abuja and Port Harcourt.",
+      "source": "on-page content",
+      "wordCount": 59
+    },
+    "/faqs/": {
+      "url": "/faqs/",
+      "templateType": "faq",
+      "question": "What do Beyond Borders buyers usually ask before they reserve a home or plot?",
+      "before": "The buyer questions cover where Beyond Borders builds, whether you can buy a house or a plot, how fees and payment plans are described, and how to book an inspection. The offices are in Jahi, Abuja and GRA Phase 2, Port Harcourt. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/contact-us/",
+        "anchor": "Abuja and Port Harcourt offices"
+      },
+      "answerPlain": "The buyer questions cover where Beyond Borders builds, whether you can buy a house or a plot, how fees and payment plans are described, and how to book an inspection. The offices are in Jahi, Abuja and GRA Phase 2, Port Harcourt. The linked page covers Abuja and Port Harcourt offices.",
+      "source": "on-page content",
+      "wordCount": 51
+    },
+    "/contact-us/": {
+      "url": "/contact-us/",
+      "templateType": "contact",
+      "question": "How do I contact the Beyond Borders offices in Abuja and Port Harcourt?",
+      "before": "The Abuja office is Plot 84, Victor B.K Crescent, off Garba Idris Street, Jahi. The Port Harcourt office is First Floor, Vine Yard Plaza, 88 Woji Road, GRA Phase 2. Call +234 907 171 1222 in Abuja or +234 902 849 7393 in Port Harcourt, or email info@beyondborders.ng. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "The Abuja office is Plot 84, Victor B.K Crescent, off Garba Idris Street, Jahi. The Port Harcourt office is First Floor, Vine Yard Plaza, 88 Woji Road, GRA Phase 2. Call +234 907 171 1222 in Abuja or +234 902 849 7393 in Port Harcourt, or email info@beyondborders.ng. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 54
+    },
+    "/schedule-an-inspection/": {
+      "url": "/schedule-an-inspection/",
+      "templateType": "inspection",
+      "question": "How do I book a Beyond Borders site inspection in Abuja or Port Harcourt?",
+      "before": "Use this page to book a site inspection at a Beyond Borders project in Abuja or Port Harcourt. Choose the estate, a date, and a time. You can also call the Jahi office or the Port Harcourt office if you would rather arrange the visit by phone. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/contact-us/",
+        "anchor": "Abuja and Port Harcourt offices"
+      },
+      "answerPlain": "Use this page to book a site inspection at a Beyond Borders project in Abuja or Port Harcourt. Choose the estate, a date, and a time. You can also call the Jahi office or the Port Harcourt office if you would rather arrange the visit by phone. The linked page covers Abuja and Port Harcourt offices.",
+      "source": "on-page content",
+      "wordCount": 56
+    },
+    "/blog/": {
+      "url": "/blog/",
+      "templateType": "blog-index",
+      "question": "What does the Beyond Borders blog publish?",
+      "before": "The blog publishes construction notes and current offers from Beyond Borders, including Christmas prices that the site has published for White City Beverly. Older posts from 2017 and 2018 keep their original addresses. A live estate price still belongs on the estate page. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "The blog publishes construction notes and current offers from Beyond Borders, including Christmas prices that the site has published for White City Beverly. Older posts from 2017 and 2018 keep their original addresses. A live estate price still belongs on the estate page. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 53
+    },
+    "/our-projects/": {
+      "url": "/our-projects/",
+      "templateType": "service-index",
+      "question": "What design and construction services does Beyond Borders provide in Abuja?",
+      "before": "Beyond Borders provides architectural design, general construction, interior design, flooring and roofing, and interior and exterior painting for homes and estates in Abuja. Plot prices, house packages, and inspections stay on the houses and lands pages. Call the Jahi office to arrange a visit. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "Beyond Borders provides architectural design, general construction, interior design, flooring and roofing, and interior and exterior painting for homes and estates in Abuja. Plot prices, house packages, and inspections stay on the houses and lands pages. Call the Jahi office to arrange a visit. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 50
+    },
+    "/enquiry/": {
+      "url": "/enquiry/",
+      "templateType": "enquiry",
+      "question": "How do I send a property enquiry to Beyond Borders?",
+      "before": "The enquiry form asks what you want to buy, your budget, and your purpose. A Beyond Borders consultant follows up with property options in Abuja or Port Harcourt. It is a qualification form, not a reservation, and it does not publish a new price. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "The enquiry form asks what you want to buy, your budget, and your purpose. A Beyond Borders consultant follows up with property options in Abuja or Port Harcourt. It is a qualification form, not a reservation, and it does not publish a new price. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 54
+    },
+    "/our-projects/architectural-design/": {
+      "url": "/our-projects/architectural-design/",
+      "templateType": "service",
+      "question": "What does Beyond Borders include in Architectural Design?",
+      "before": "Architectural Design from Beyond Borders is thoughtful residential and estate architecture shaped around Abuja living — from smart duplexes to terrace homes. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/our-projects/",
+        "anchor": "design and construction services"
+      },
+      "answerPlain": "Architectural Design from Beyond Borders is thoughtful residential and estate architecture shaped around Abuja living — from smart duplexes to terrace homes. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers design and construction services.",
+      "source": "on-page content",
+      "wordCount": 50
+    },
+    "/our-projects/general-construction/": {
+      "url": "/our-projects/general-construction/",
+      "templateType": "service",
+      "question": "What does Beyond Borders include in General Construction?",
+      "before": "General Construction from Beyond Borders is end-to-end building delivery with home-grown engineers and clear site discipline. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/our-projects/",
+        "anchor": "design and construction services"
+      },
+      "answerPlain": "General Construction from Beyond Borders is end-to-end building delivery with home-grown engineers and clear site discipline. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers design and construction services.",
+      "source": "on-page content",
+      "wordCount": 44
+    },
+    "/our-projects/interior-design/": {
+      "url": "/our-projects/interior-design/",
+      "templateType": "service",
+      "question": "What does Beyond Borders include in Interior Design?",
+      "before": "Interior Design from Beyond Borders is warm, liveable interiors matched to your unit type and finishing package. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/our-projects/",
+        "anchor": "design and construction services"
+      },
+      "answerPlain": "Interior Design from Beyond Borders is warm, liveable interiors matched to your unit type and finishing package. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers design and construction services.",
+      "source": "on-page content",
+      "wordCount": 45
+    },
+    "/our-projects/flooring-roofing/": {
+      "url": "/our-projects/flooring-roofing/",
+      "templateType": "service",
+      "question": "What does Beyond Borders include in Flooring & Roofing?",
+      "before": "Flooring & Roofing from Beyond Borders is durable roofing systems and flooring selections built for Abuja weather. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/our-projects/",
+        "anchor": "design and construction services"
+      },
+      "answerPlain": "Flooring & Roofing from Beyond Borders is durable roofing systems and flooring selections built for Abuja weather. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers design and construction services.",
+      "source": "on-page content",
+      "wordCount": 45
+    },
+    "/our-projects/int-ext-painting/": {
+      "url": "/our-projects/int-ext-painting/",
+      "templateType": "service",
+      "question": "What does Beyond Borders include in INT/EXT Painting?",
+      "before": "INT/EXT Painting from Beyond Borders is interior and exterior painting with estate-grade finishes. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/our-projects/",
+        "anchor": "design and construction services"
+      },
+      "answerPlain": "INT/EXT Painting from Beyond Borders is interior and exterior painting with estate-grade finishes. The work sits alongside the company's smart homes and land in Abuja. A visit is arranged through the Jahi office. The linked page covers design and construction services.",
+      "source": "on-page content",
+      "wordCount": 41
+    },
+    "/houses-white-city-beverly/": {
+      "url": "/houses-white-city-beverly/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at White City Beverly?",
+      "before": "White City Beverly is a Beyond Borders estate in Idu Abuja. This page lists 2–5 Bed Smart Homes + BQ. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-white-city-beverly/",
+        "anchor": "White City Beverly plots"
+      },
+      "answerPlain": "White City Beverly is a Beyond Borders estate in Idu Abuja. This page lists 2–5 Bed Smart Homes + BQ. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Beverly plots.",
+      "source": "on-page content",
+      "wordCount": 43
+    },
+    "/lands-white-city-beverly/": {
+      "url": "/lands-white-city-beverly/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at White City Beverly?",
+      "before": "White City Beverly is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM Buy & Build. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-beverly/",
+        "anchor": "White City Beverly homes"
+      },
+      "answerPlain": "White City Beverly is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM Buy & Build. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Beverly homes.",
+      "source": "on-page content",
+      "wordCount": 43
+    },
+    "/houses-white-city-savanah/": {
+      "url": "/houses-white-city-savanah/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at White City Savanah?",
+      "before": "White City Savanah is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-white-city-savanah/",
+        "anchor": "White City Savanah plots"
+      },
+      "answerPlain": "White City Savanah is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Savanah plots.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/lands-white-city-savanah/": {
+      "url": "/lands-white-city-savanah/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at White City Savanah?",
+      "before": "White City Savanah is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-savanah/",
+        "anchor": "White City Savanah homes"
+      },
+      "answerPlain": "White City Savanah is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Savanah homes.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/houses-white-city-dallas/": {
+      "url": "/houses-white-city-dallas/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at White City Dallas?",
+      "before": "White City Dallas is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-white-city-dallas/",
+        "anchor": "White City Dallas plots"
+      },
+      "answerPlain": "White City Dallas is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Dallas plots.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/lands-white-city-dallas/": {
+      "url": "/lands-white-city-dallas/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at White City Dallas?",
+      "before": "White City Dallas is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-dallas/",
+        "anchor": "White City Dallas homes"
+      },
+      "answerPlain": "White City Dallas is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Dallas homes.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/houses-royal-city-beverly/": {
+      "url": "/houses-royal-city-beverly/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Royal City Beverly?",
+      "before": "Royal City Beverly is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-royal-city-beverly/",
+        "anchor": "Royal City Beverly plots"
+      },
+      "answerPlain": "Royal City Beverly is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Royal City Beverly plots.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/lands-royal-city-beverly/": {
+      "url": "/lands-royal-city-beverly/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Royal City Beverly?",
+      "before": "Royal City Beverly is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-royal-city-beverly/",
+        "anchor": "Royal City Beverly homes"
+      },
+      "answerPlain": "Royal City Beverly is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Royal City Beverly homes.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/houses-royal-city-phase-1/": {
+      "url": "/houses-royal-city-phase-1/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Royal City Phase 1?",
+      "before": "Royal City Phase 1 is a Beyond Borders estate in Idu Abuja. This page lists Legacy Idu phase — houses & plots. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-royal-city-phase-1/",
+        "anchor": "Royal City Phase 1 plots"
+      },
+      "answerPlain": "Royal City Phase 1 is a Beyond Borders estate in Idu Abuja. This page lists Legacy Idu phase — houses & plots. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Royal City Phase 1 plots.",
+      "source": "on-page content",
+      "wordCount": 46
+    },
+    "/lands-royal-city-phase-1/": {
+      "url": "/lands-royal-city-phase-1/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Royal City Phase 1?",
+      "before": "Royal City Phase 1 is a Beyond Borders land release in Idu Abuja. Published sizes include Plots available on inquiry. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-royal-city-phase-1/",
+        "anchor": "Royal City Phase 1 homes"
+      },
+      "answerPlain": "Royal City Phase 1 is a Beyond Borders land release in Idu Abuja. Published sizes include Plots available on inquiry. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Royal City Phase 1 homes.",
+      "source": "on-page content",
+      "wordCount": 44
+    },
+    "/houses-royal-city-dallas/": {
+      "url": "/houses-royal-city-dallas/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Royal City Dallas?",
+      "before": "Royal City Dallas is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-royal-city-dallas/",
+        "anchor": "Royal City Dallas plots"
+      },
+      "answerPlain": "Royal City Dallas is a Beyond Borders estate in Idu Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Royal City Dallas plots.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/lands-royal-city-dallas/": {
+      "url": "/lands-royal-city-dallas/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Royal City Dallas?",
+      "before": "Royal City Dallas is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-royal-city-dallas/",
+        "anchor": "Royal City Dallas homes"
+      },
+      "answerPlain": "Royal City Dallas is a Beyond Borders land release in Idu Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Royal City Dallas homes.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/houses-white-city-aspen-1/": {
+      "url": "/houses-white-city-aspen-1/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at White City Aspen 1?",
+      "before": "White City Aspen 1 is a Beyond Borders estate in Kuje Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-white-city-aspen-1/",
+        "anchor": "White City Aspen 1 plots"
+      },
+      "answerPlain": "White City Aspen 1 is a Beyond Borders estate in Kuje Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Aspen 1 plots.",
+      "source": "on-page content",
+      "wordCount": 44
+    },
+    "/lands-white-city-aspen-1/": {
+      "url": "/lands-white-city-aspen-1/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at White City Aspen 1?",
+      "before": "White City Aspen 1 is a Beyond Borders land release in Kuje Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-aspen-1/",
+        "anchor": "White City Aspen 1 homes"
+      },
+      "answerPlain": "White City Aspen 1 is a Beyond Borders land release in Kuje Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Aspen 1 homes.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/houses-white-city-aspen-2/": {
+      "url": "/houses-white-city-aspen-2/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at White City Aspen 2?",
+      "before": "White City Aspen 2 is a Beyond Borders estate in Kuje Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-white-city-aspen-2/",
+        "anchor": "White City Aspen 2 plots"
+      },
+      "answerPlain": "White City Aspen 2 is a Beyond Borders estate in Kuje Abuja. This page lists 3–6 Bed Smart Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Aspen 2 plots.",
+      "source": "on-page content",
+      "wordCount": 44
+    },
+    "/lands-white-city-aspen-2/": {
+      "url": "/lands-white-city-aspen-2/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at White City Aspen 2?",
+      "before": "White City Aspen 2 is a Beyond Borders land release in Kuje Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-aspen-2/",
+        "anchor": "White City Aspen 2 homes"
+      },
+      "answerPlain": "White City Aspen 2 is a Beyond Borders land release in Kuje Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White City Aspen 2 homes.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/houses-white-country-parks/": {
+      "url": "/houses-white-country-parks/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at White Country Parks & Gardens?",
+      "before": "White Country Parks & Gardens is a Beyond Borders estate in Ketti 1&2, Abuja. This page lists 3–6 Bed Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-white-country-parks/",
+        "anchor": "White Country Parks & Gardens plots"
+      },
+      "answerPlain": "White Country Parks & Gardens is a Beyond Borders estate in Ketti 1&2, Abuja. This page lists 3–6 Bed Duplex Packages. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White Country Parks & Gardens plots.",
+      "source": "on-page content",
+      "wordCount": 46
+    },
+    "/lands-white-country-parks/": {
+      "url": "/lands-white-country-parks/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at White Country Parks & Gardens?",
+      "before": "White Country Parks & Gardens is a Beyond Borders land release in Ketti 1&2, Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-country-parks/",
+        "anchor": "White Country Parks & Gardens homes"
+      },
+      "answerPlain": "White Country Parks & Gardens is a Beyond Borders land release in Ketti 1&2, Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers White Country Parks & Gardens homes.",
+      "source": "on-page content",
+      "wordCount": 45
+    },
+    "/houses-kingscity-davos/": {
+      "url": "/houses-kingscity-davos/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at KingsCity Davos 1&2?",
+      "before": "KingsCity Davos 1&2 is a Beyond Borders estate in Katampe Extension, Abuja. This page lists 3–6 Bed Smart Homes + BQ. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-kingscity-davos/",
+        "anchor": "KingsCity Davos 1&2 plots"
+      },
+      "answerPlain": "KingsCity Davos 1&2 is a Beyond Borders estate in Katampe Extension, Abuja. This page lists 3–6 Bed Smart Homes + BQ. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers KingsCity Davos 1&2 plots.",
+      "source": "on-page content",
+      "wordCount": 44
+    },
+    "/lands-kingscity-davos/": {
+      "url": "/lands-kingscity-davos/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at KingsCity Davos 1&2?",
+      "before": "KingsCity Davos 1&2 is a Beyond Borders land release in Katampe Extension, Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-kingscity-davos/",
+        "anchor": "KingsCity Davos 1&2 homes"
+      },
+      "answerPlain": "KingsCity Davos 1&2 is a Beyond Borders land release in Katampe Extension, Abuja. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers KingsCity Davos 1&2 homes.",
+      "source": "on-page content",
+      "wordCount": 41
+    },
+    "/houses-white-court/": {
+      "url": "/houses-white-court/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at The White Court?",
+      "before": "The White Court is a Beyond Borders estate in Jahi Abuja. This page lists 5 Bed Premium Smart Duplex + BQ. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "The White Court is a Beyond Borders estate in Jahi Abuja. This page lists 5 Bed Premium Smart Duplex + BQ. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/houses-beyond-borders-lifecamp/": {
+      "url": "/houses-beyond-borders-lifecamp/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Beyond Borders Lifecamp?",
+      "before": "Beyond Borders Lifecamp is a Beyond Borders estate in Lifecamp Abuja. This page lists Smart homes & Buy & Build. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-beyond-borders-lifecamp/",
+        "anchor": "Beyond Borders Lifecamp plots"
+      },
+      "answerPlain": "Beyond Borders Lifecamp is a Beyond Borders estate in Lifecamp Abuja. This page lists Smart homes & Buy & Build. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Beyond Borders Lifecamp plots.",
+      "source": "on-page content",
+      "wordCount": 43
+    },
+    "/lands-beyond-borders-lifecamp/": {
+      "url": "/lands-beyond-borders-lifecamp/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Beyond Borders Lifecamp?",
+      "before": "Beyond Borders Lifecamp is a Beyond Borders land release in Lifecamp Abuja. Published sizes include Plots on inquiry. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-beyond-borders-lifecamp/",
+        "anchor": "Beyond Borders Lifecamp homes"
+      },
+      "answerPlain": "Beyond Borders Lifecamp is a Beyond Borders land release in Lifecamp Abuja. Published sizes include Plots on inquiry. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Beyond Borders Lifecamp homes.",
+      "source": "on-page content",
+      "wordCount": 41
+    },
+    "/houses-beyond-borders-guzape/": {
+      "url": "/houses-beyond-borders-guzape/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Beyond Borders Guzape?",
+      "before": "Beyond Borders Guzape is a Beyond Borders estate in Guzape Abuja. This page lists Smart homes & Buy & Build. Beyond Borders Guzape is sold out and closed to new allocation, so this release is not open for booking. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-beyond-borders-guzape/",
+        "anchor": "Beyond Borders Guzape plots"
+      },
+      "answerPlain": "Beyond Borders Guzape is a Beyond Borders estate in Guzape Abuja. This page lists Smart homes & Buy & Build. Beyond Borders Guzape is sold out and closed to new allocation, so this release is not open for booking. The linked page covers Beyond Borders Guzape plots.",
+      "source": "on-page content",
+      "wordCount": 47
+    },
+    "/lands-beyond-borders-guzape/": {
+      "url": "/lands-beyond-borders-guzape/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Beyond Borders Guzape?",
+      "before": "Beyond Borders Guzape is a Beyond Borders land release in Guzape Abuja. Published sizes include Plots on inquiry. Beyond Borders Guzape is sold out and closed to new allocation, so this release is not open for booking. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-beyond-borders-guzape/",
+        "anchor": "Beyond Borders Guzape homes"
+      },
+      "answerPlain": "Beyond Borders Guzape is a Beyond Borders land release in Guzape Abuja. Published sizes include Plots on inquiry. Beyond Borders Guzape is sold out and closed to new allocation, so this release is not open for booking. The linked page covers Beyond Borders Guzape homes.",
+      "source": "on-page content",
+      "wordCount": 45
+    },
+    "/houses-beyond-borders-jahi/": {
+      "url": "/houses-beyond-borders-jahi/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Beyond Borders Jahi?",
+      "before": "Beyond Borders Jahi is a Beyond Borders estate in Jahi Abuja. This page lists Smart homes & Buy & Build. Beyond Borders Jahi is sold out and closed to new allocation, so this release is not open for booking. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-beyond-borders-jahi/",
+        "anchor": "Beyond Borders Jahi plots"
+      },
+      "answerPlain": "Beyond Borders Jahi is a Beyond Borders estate in Jahi Abuja. This page lists Smart homes & Buy & Build. Beyond Borders Jahi is sold out and closed to new allocation, so this release is not open for booking. The linked page covers Beyond Borders Jahi plots.",
+      "source": "on-page content",
+      "wordCount": 47
+    },
+    "/lands-beyond-borders-jahi/": {
+      "url": "/lands-beyond-borders-jahi/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Beyond Borders Jahi?",
+      "before": "Beyond Borders Jahi is a Beyond Borders land release in Jahi Abuja. Published sizes include Plots on inquiry. Beyond Borders Jahi is sold out and closed to new allocation, so this release is not open for booking. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-beyond-borders-jahi/",
+        "anchor": "Beyond Borders Jahi homes"
+      },
+      "answerPlain": "Beyond Borders Jahi is a Beyond Borders land release in Jahi Abuja. Published sizes include Plots on inquiry. Beyond Borders Jahi is sold out and closed to new allocation, so this release is not open for booking. The linked page covers Beyond Borders Jahi homes.",
+      "source": "on-page content",
+      "wordCount": 45
+    },
+    "/lands-kingscity-manhattan/": {
+      "url": "/lands-kingscity-manhattan/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Kings City Manhattan Parks?",
+      "before": "Kings City Manhattan Parks is a Beyond Borders land release in Igurita, Port Harcourt. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "Kings City Manhattan Parks is a Beyond Borders land release in Igurita, Port Harcourt. Published sizes include 250–750 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/lands-kingscity-parks-gardens/": {
+      "url": "/lands-kingscity-parks-gardens/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at KingsCity Parks & Gardens?",
+      "before": "KingsCity Parks & Gardens is a Beyond Borders land release in Isiokpo, Port Harcourt. Published sizes include 250–450 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "KingsCity Parks & Gardens is a Beyond Borders land release in Isiokpo, Port Harcourt. Published sizes include 250–450 SQM. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/lands-kingscity-los-angeles/": {
+      "url": "/lands-kingscity-los-angeles/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Kingscity Los Angeles?",
+      "before": "Kingscity Los Angeles is a Beyond Borders land release in Omagwa, Port Harcourt. Published sizes include 250–450 SQM. Prices published for this project are on the page and should be confirmed at inspection. Book a site inspection to confirm what is currently open. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "Kingscity Los Angeles is a Beyond Borders land release in Omagwa, Port Harcourt. Published sizes include 250–450 SQM. Prices published for this project are on the page and should be confirmed at inspection. Book a site inspection to confirm what is currently open. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 49
+    },
+    "/lands-hectare-abuja/": {
+      "url": "/lands-hectare-abuja/",
+      "templateType": "estate-lands",
+      "question": "What is Hectare O'Clock land from Beyond Borders in Abuja?",
+      "before": "Hectare O'Clock is Beyond Borders land for estate development in Abuja, offered as 1 hectare, or 10,000 square metre, parcels. The corridors named on the page include Idu Railway, Katampe Extension, Kuje, and Ketti. The published price for each parcel is on this page. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "Hectare O'Clock is Beyond Borders land for estate development in Abuja, offered as 1 hectare, or 10,000 square metre, parcels. The corridors named on the page include Idu Railway, Katampe Extension, Kuje, and Ketti. The published price for each parcel is on this page. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 50
+    },
+    "/houses-halaand-estate/": {
+      "url": "/houses-halaand-estate/",
+      "templateType": "estate-houses",
+      "question": "What homes does Beyond Borders offer at Halaand Estate?",
+      "before": "Halaand Estate is a Beyond Borders estate in Katampe Abuja. This page lists Housing units from ₦69M. Prices published for this project are on the page and should be confirmed at inspection. Book a site inspection to confirm what is currently open. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-halaand-estate/",
+        "anchor": "Halaand Estate plots"
+      },
+      "answerPlain": "Halaand Estate is a Beyond Borders estate in Katampe Abuja. This page lists Housing units from ₦69M. Prices published for this project are on the page and should be confirmed at inspection. Book a site inspection to confirm what is currently open. The linked page covers Halaand Estate plots.",
+      "source": "on-page content",
+      "wordCount": 49
+    },
+    "/lands-halaand-estate/": {
+      "url": "/lands-halaand-estate/",
+      "templateType": "estate-lands",
+      "question": "What plots does Beyond Borders offer at Halaand Estate?",
+      "before": "Halaand Estate is a Beyond Borders land release in Katampe Abuja. Published sizes include Serviced plots from ₦14.9M · Hectares from ₦449M. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-halaand-estate/",
+        "anchor": "Halaand Estate homes"
+      },
+      "answerPlain": "Halaand Estate is a Beyond Borders land release in Katampe Abuja. Published sizes include Serviced plots from ₦14.9M · Hectares from ₦449M. Prices published for this project are on the page and should be confirmed at inspection. The linked page covers Halaand Estate homes.",
+      "source": "on-page content",
+      "wordCount": 44
+    },
+    "/houses-beyond-towers/": {
+      "url": "/houses-beyond-towers/",
+      "templateType": "estate-houses",
+      "question": "What is Beyond Towers in Jabi, Abuja?",
+      "before": "Beyond Towers is The Borderless, twin towers in Jabi, Abuja, with residential apartments and a skybridge. This page is the homes listing. Ask Beyond Borders for availability rather than reading a fixed naira price. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/lands-beyond-towers/",
+        "anchor": "The Borderless — Beyond Twin Towers plots"
+      },
+      "answerPlain": "Beyond Towers is The Borderless, twin towers in Jabi, Abuja, with residential apartments and a skybridge. This page is the homes listing. Ask Beyond Borders for availability rather than reading a fixed naira price. The linked page covers The Borderless — Beyond Twin Towers plots.",
+      "source": "on-page content",
+      "wordCount": 45
+    },
+    "/lands-beyond-towers/": {
+      "url": "/lands-beyond-towers/",
+      "templateType": "estate-lands",
+      "question": "What commercial space does Beyond Borders list at Beyond Towers in Jabi?",
+      "before": "The Beyond Towers lands page covers retail and commercial space in The Borderless, twin towers in Jabi, Abuja. Residential apartments are described on the homes page. Ask Beyond Borders for current availability. Book a site inspection to confirm what is currently open. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-beyond-towers/",
+        "anchor": "Beyond Towers"
+      },
+      "answerPlain": "The Beyond Towers lands page covers retail and commercial space in The Borderless, twin towers in Jabi, Abuja. Residential apartments are described on the homes page. Ask Beyond Borders for current availability. Book a site inspection to confirm what is currently open. The linked page covers Beyond Towers.",
+      "source": "on-page content",
+      "wordCount": 48
+    },
+    "/houses-christ-embassy-convention/": {
+      "url": "/houses-christ-embassy-convention/",
+      "templateType": "estate-houses",
+      "question": "What is the International Convention Grounds project in Port Harcourt?",
+      "before": "International Convention Grounds is an ongoing 14,000-seat church auditorium at Airport Road, Port Harcourt, developed by Beyond Borders Real Estate. The page describes it as a project of Christ Embassy Convention Grounds, Port Harcourt DSP. It is not a house or plot listing. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/schedule-an-inspection/",
+        "anchor": "site inspection"
+      },
+      "answerPlain": "International Convention Grounds is an ongoing 14,000-seat church auditorium at Airport Road, Port Harcourt, developed by Beyond Borders Real Estate. The page describes it as a project of Christ Embassy Convention Grounds, Port Harcourt DSP. It is not a house or plot listing. The linked page covers site inspection.",
+      "source": "on-page content",
+      "wordCount": 49
+    },
+    "/same-global-estate-abuja/": {
+      "url": "/same-global-estate-abuja/",
+      "templateType": "blog",
+      "question": "What is Same Global Estate in Abuja, and is it a Beyond Borders project?",
+      "before": "Same Global Estate is a housing neighborhood in Abuja, not a Beyond Borders project. No official website was verified; the public map is linked. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/estates/",
+        "anchor": "estates in Abuja and Port Harcourt"
+      },
+      "answerPlain": "Same Global Estate is a housing neighborhood in Abuja, not a Beyond Borders project. No official website was verified; the public map is linked. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers estates in Abuja and Port Harcourt.",
+      "source": "on-page content",
+      "wordCount": 54
+    },
+    "/white-city-beverly-silver-christmas-promo/": {
+      "url": "/white-city-beverly-silver-christmas-promo/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “Silver: 3-Bedroom Duplex with BQ at White City Beverly, Now ₦119 Million” say?",
+      "before": "The Silver 3-bedroom duplex with BQ at White City Beverly, opposite Idu Railway, Abuja, is ₦119 million this Christmas — down from ₦238 million. FCDA approved. T&Cs apply. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-beverly/",
+        "anchor": "White City Beverly homes"
+      },
+      "answerPlain": "The Silver 3-bedroom duplex with BQ at White City Beverly, opposite Idu Railway, Abuja, is ₦119 million this Christmas — down from ₦238 million. FCDA approved. T&Cs apply. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers White City Beverly homes.",
+      "source": "on-page content",
+      "wordCount": 56
+    },
+    "/white-city-beverly-christmas-promo/": {
+      "url": "/white-city-beverly-christmas-promo/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “Special Christmas Promo: 50% Off White City Beverly Plots” say?",
+      "before": "Serviced plots at White City Beverly, directly opposite Idu Railway Station, Abuja, are 50% off this Christmas — from ₦20 million, with fees waived and an instant gift. T&Cs apply. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses-white-city-beverly/",
+        "anchor": "White City Beverly homes"
+      },
+      "answerPlain": "Serviced plots at White City Beverly, directly opposite Idu Railway Station, Abuja, are 50% off this Christmas — from ₦20 million, with fees waived and an instant gift. T&Cs apply. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers White City Beverly homes.",
+      "source": "on-page content",
+      "wordCount": 58
+    },
+    "/5-points-to-consider-when-choosing-a-general-contractor/": {
+      "url": "/5-points-to-consider-when-choosing-a-general-contractor/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “5 Points to Consider When Choosing a General Contractor” say?",
+      "before": "Practical checks before you appoint a contractor for a residential or estate build. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "Practical checks before you appoint a contractor for a residential or estate build. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 43
+    },
+    "/commercial-construction-trends-of-2018-19/": {
+      "url": "/commercial-construction-trends-of-2018-19/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “Commercial Construction Trends of 2018-19” say?",
+      "before": "Notes on efficiency, materials and delivery models that still influence projects today. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "Notes on efficiency, materials and delivery models that still influence projects today. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/artificial-intelligence-meets-construction/": {
+      "url": "/artificial-intelligence-meets-construction/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “Artificial Intelligence Meets Construction” say?",
+      "before": "How digital tools assist planning, safety awareness and progress tracking on site. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "How digital tools assist planning, safety awareness and progress tracking on site. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 42
+    },
+    "/how-to-integrate-bim-into-small-practices/": {
+      "url": "/how-to-integrate-bim-into-small-practices/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “How to Integrate BIM Into Small Practices” say?",
+      "before": "A pragmatic path for smaller teams adopting building information modelling. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "A pragmatic path for smaller teams adopting building information modelling. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 40
+    },
+    "/construction-output-slips-again/": {
+      "url": "/construction-output-slips-again/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “Construction Output Slips Again” say?",
+      "before": "Market cycles remind developers to stress-test programmes and cashflow. This note is from Beyond Borders and does not add a price that the post itself does not already state. Book a site inspection to confirm what is currently open. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "Market cycles remind developers to stress-test programmes and cashflow. This note is from Beyond Borders and does not add a price that the post itself does not already state. Book a site inspection to confirm what is currently open. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 49
+    },
+    "/within-the-construction-industry-as-their-overdraft/": {
+      "url": "/within-the-construction-industry-as-their-overdraft/",
+      "templateType": "blog",
+      "question": "What does the Beyond Borders note “Within the construction industry as their overdraft” say?",
+      "before": "Cashflow pressure is common on builds — plan contingency before the overdraft becomes the project plan. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers ",
+      "after": ".",
+      "link": {
+        "href": "/houses/",
+        "anchor": "smart homes for sale in Abuja"
+      },
+      "answerPlain": "Cashflow pressure is common on builds — plan contingency before the overdraft becomes the project plan. This note is from Beyond Borders and does not add a price that the post itself does not already state. The linked page covers smart homes for sale in Abuja.",
+      "source": "on-page content",
+      "wordCount": 46
+    }
+  }
+}

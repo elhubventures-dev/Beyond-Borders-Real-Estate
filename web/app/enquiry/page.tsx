@@ -1,5 +1,6 @@
 import { pageMetadata } from "@/lib/metadata";
 import Image from "next/image";
+import { QuickAnswer } from "@/components/seo/QuickAnswer";
 import { EnquiryForm } from "@/components/sections/EnquiryForm";
 import { site } from "@/content/site";
 
@@ -26,6 +27,7 @@ export default function EnquiryPage() {
           <h1 className="mt-3 font-display text-3xl font-medium tracking-tight text-bb-obsidian sm:text-4xl">
             Real Estate Enquiry & Buyer Qualification
           </h1>
+          <QuickAnswer path="/enquiry/" />
           <p className="mt-3 font-display text-xl text-bb-bronze-dark">Achieving More</p>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-600">
             Thank you for your interest in our real estate investment opportunities. Kindly complete this short form to

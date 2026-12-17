@@ -1,0 +1,14 @@
+{
+  "brand": "Beyond Borders",
+  "legalName": "Beyond Borders Real Estate Ltd",
+  "email": "info@beyondborders.ng",
+  "phoneAbuja": "+234 907 171 1222",
+  "phonePortHarcourt": "+234 902 849 7393",
+  "officeAbuja": "Plot 84, Victor B.K Crescent, off Garba Idris Street, Jahi, Abuja",
+  "officePortHarcourt": "First Floor, Vine Yard Plaza, 88 Woji Road, GRA Phase 2, Port Harcourt",
+  "markets": ["Abuja", "Port Harcourt"],
+  "offers": ["smart homes", "Buy and Build packages", "titled land"],
+  "managingDirector": "Mr. Patrick Sile",
+  "managingDirectorFrom": "1 September 2026",
+  "source": "web/content/site.ts, web/content/pages.ts, and web/content/projects.ts"
+}

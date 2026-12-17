@@ -71,7 +71,7 @@ export function HousesProjectBody({ project }: { project: Project }) {
       <ProjectProgressGallery project={project} />
       <EstateFees project={project} />
       <FeatureList features={project.features} path={path} linkUsed={linkUsed} />
-      <EstateFaqs project={project} />
+      <EstateFaqs project={project} path={path} />
       {!project.soldOut && <CTABand />}
     </>
   );
@@ -105,7 +105,7 @@ export function LandsProjectBody({ project }: { project: Project }) {
       <ProjectProgressGallery project={project} />
       <EstateFees project={project} />
       <FeatureList features={project.features} path={path} linkUsed={linkUsed} />
-      <EstateFaqs project={project} />
+      <EstateFaqs project={project} path={path} />
       {!project.soldOut && <CTABand />}
     </>
   );

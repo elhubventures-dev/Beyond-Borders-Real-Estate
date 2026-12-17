@@ -9,6 +9,7 @@ import { aboutPageJsonLd, breadcrumbJsonLd } from "@/lib/schema";
 import { CTABand } from "@/components/sections/ProjectParts";
 import { VideoBand } from "@/components/sections/VideoBand";
 import { BrandGallery } from "@/components/sections/BrandGallery";
+import { QuickAnswer } from "@/components/seo/QuickAnswer";
 import { DownloadGate } from "@/components/ui/DownloadGate";
 
 
@@ -56,6 +57,7 @@ export default function OurCompanyPage() {
             <h1 className="mt-3 font-display text-4xl font-medium tracking-tight text-bb-obsidian sm:text-5xl lg:text-6xl">
               {aboutPage.title}
             </h1>
+            <QuickAnswer path="/our-company/" />
             <p className="mt-4 font-display text-2xl text-bb-bronze-dark sm:text-3xl">{aboutPage.headline}</p>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">{aboutPage.answer}</p>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">{lead}</p>

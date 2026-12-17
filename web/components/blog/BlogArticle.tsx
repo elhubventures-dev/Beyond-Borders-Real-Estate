@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost } from "@/content/blog";
 import { publicImageSize } from "@/lib/public-image";
+import { QuickAnswer } from "@/components/seo/QuickAnswer";
 import { linkifyText } from "@/lib/linkify";
 
 function formatDate(iso: string) {
@@ -42,6 +43,7 @@ export function BlogArticle({ post, posts }: { post: BlogPost; posts: BlogPost[]
           <h1 className="mt-4 max-w-3xl font-display text-4xl font-medium tracking-tight text-bb-obsidian sm:text-5xl">
             {post.title}
           </h1>
+          <QuickAnswer path={path} />
           <p className="mt-4 text-sm text-slate-600">
             <time dateTime={post.date}>{formatDate(post.date)}</time>
             <span className="px-2 text-bb-muted-light" aria-hidden>

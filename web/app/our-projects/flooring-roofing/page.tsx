@@ -16,7 +16,7 @@ export default function Page() {
   return (
     <>
       <JsonLd data={serviceJsonLd(service)} />
-      <PageHero title={service.title} subtitle={service.summary} />
+      <PageHero title={service.title} subtitle={service.summary} path={PATH} />
       <section className="mx-auto max-w-3xl px-4 py-12">
         <p className="text-lg leading-relaxed text-bb-muted">{service.body}</p>
       </section>

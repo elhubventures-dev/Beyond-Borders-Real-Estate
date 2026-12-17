@@ -13,6 +13,7 @@ export default function ScheduleInspectionPage() {
         title="Schedule A Private Site Inspection"
         subtitle="Book a guided on-site verification with our senior project surveyor. Inspect physical beacons, infrastructure progress, and architectural typologies."
         category="Direct Client Advisory"
+        path="/schedule-an-inspection/"
       />
       <section className="mx-auto grid max-w-7xl items-stretch gap-10 px-6 py-14 md:py-20 lg:grid-cols-[1.2fr_0.8fr]">
         <div>
