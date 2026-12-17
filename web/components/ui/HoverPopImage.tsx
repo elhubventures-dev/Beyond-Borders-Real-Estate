@@ -16,13 +16,13 @@ function mediaSrc(src: string) {
   return src.includes("?") ? `${src}&v=${MEDIA_CACHE}` : `${src}?v=${MEDIA_CACHE}`;
 }
 
-function FlyerFrame({ src }: { src: string }) {
+function FlyerFrame({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="overflow-hidden rounded-md border border-white/20 bg-bb-obsidian shadow-[0_32px_80px_-16px_rgba(11,15,23,0.7)] ring-1 ring-bb-obsidian/20">
       <div className="relative aspect-[3/4] w-full bg-bb-obsidian sm:aspect-[4/5]">
         <Image
           src={src}
-          alt=""
+          alt={alt}
           fill
           unoptimized
           className="object-contain p-1"
@@ -156,7 +156,7 @@ export function HoverPopImage({
       <div className="absolute inset-0 overflow-hidden">
         <Image
           src={resolved}
-          alt={onClick ? "" : alt}
+          alt={alt}
           fill
           unoptimized
           draggable={false}
@@ -176,7 +176,7 @@ export function HoverPopImage({
         className="pointer-events-none absolute left-1/2 top-1/2 z-50 hidden w-[min(22rem,88vw)] -translate-x-1/2 -translate-y-[42%] scale-[0.82] opacity-0 transition-all duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] [@media(hover:hover)_and_(pointer:fine)]:block [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:pointer-events-auto [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:scale-100 [@media(hover:hover)_and_(pointer:fine)]:group-hover/media:opacity-100 sm:w-[min(26rem,70vw)]"
         aria-hidden
       >
-        <FlyerFrame src={resolved} />
+        <FlyerFrame src={resolved} alt={alt} />
       </div>
 
       {mounted &&
@@ -184,7 +184,7 @@ export function HoverPopImage({
         createPortal(
           <div className="pointer-events-none fixed inset-0 z-[80] flex items-center justify-center bg-black/45 p-6">
             <div className="w-[min(22rem,88vw)] sm:w-[min(26rem,70vw)]">
-              <FlyerFrame src={resolved} />
+              <FlyerFrame src={resolved} alt={alt} />
             </div>
           </div>,
           document.body,

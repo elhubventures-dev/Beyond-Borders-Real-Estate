@@ -63,7 +63,7 @@ function LandProjectCard({ project }: { project: Project }) {
       <div className={`relative overflow-hidden rounded-lg bg-bb-obsidian ${soldOut ? "grayscale" : ""}`}>
         <HoverPopImage
           src={project.cardImage}
-          alt=""
+          alt={title}
           sizes="(max-width: 768px) 100vw, 33vw"
         />
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[6] h-32 bg-gradient-to-t from-black from-25% via-black/75 to-transparent" />
